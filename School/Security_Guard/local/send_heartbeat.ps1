@@ -7,10 +7,15 @@
     restarts anything that is down, then HMAC-signs a status payload and
     POSTs it to the Security_Guard Notion Worker webhook.
 
-    This is the half that Notion cannot do for you. The worker watches;
-    this script is what actually keeps things online.
+    RUNS STANDALONE. Notion is optional and not required. With no env vars
+    set, this checks the stack, restarts what is down, and writes
+    security_guard.log - which is the whole job. The Notion POST is a
+    reporting nicety on top, and it costs money (Business plan + paid
+    credits per run from 2026-10-15). Skip it unless you want the dashboard.
 
-.SETUP
+    Register it with Task Scheduler and it is your watchdog, full stop.
+
+.SETUP  (OPTIONAL - only if you want Notion reporting)
     1. Deploy the worker:   ntn workers deploy --name Security_Guard
     2. Get the webhook URL: ntn workers webhooks list
     3. Set both env vars ONCE, machine-wide (run as Administrator):
@@ -130,9 +135,18 @@ $body = $payload | ConvertTo-Json -Compress -Depth 5
 $secret = $env:ATHENA_WEBHOOK_SECRET
 $url    = $env:ATHENA_GUARD_URL
 
+# Reporting to Notion is OPTIONAL and costs money (Workers need a Business
+# plan, and paid credits per run from 2026-10-15). If the env vars are not
+# set, we have already done the part that matters - checked the stack,
+# restarted what was down, and written the log. Stop here, successfully.
 if (-not $secret -or -not $url) {
-    Write-Log 'ATHENA_WEBHOOK_SECRET or ATHENA_GUARD_URL not set - see .SETUP in this file.'
-    exit 1
+    $down = @($Components | Where-Object { -not $status[$_.Key] } | ForEach-Object { $_.Name })
+    if ($down.Count -gt 0) {
+        Write-Log "local-only mode - STILL DOWN: $($down -join ', ')"
+    } else {
+        Write-Log 'local-only mode - all green'
+    }
+    exit 0
 }
 
 $hmac      = [System.Security.Cryptography.HMACSHA256]::new([Text.Encoding]::UTF8.GetBytes($secret))
