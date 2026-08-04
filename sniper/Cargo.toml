@@ -1,0 +1,9 @@
+﻿[package]
+name = "athena_sniper"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio    = { version = "1", features = ["full"] }
+ibapi    = "2"
+dotenvy  = "0.15"

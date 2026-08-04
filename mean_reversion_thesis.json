@@ -1,0 +1,68 @@
+{
+  "by_horizon": {
+    "1": {
+      "scored": 183,
+      "reversion_win_rate": 0.678,
+      "reversion_close_mean": 1.188,
+      "momentum_win_rate": 0.322,
+      "momentum_close_mean": -1.188,
+      "mom_favorable_p50": 0.418,
+      "mom_favorable_p75": 1.767,
+      "mom_adverse_p50": 2.214
+    },
+    "2": {
+      "scored": 159,
+      "reversion_win_rate": 0.711,
+      "reversion_close_mean": 1.685,
+      "momentum_win_rate": 0.283,
+      "momentum_close_mean": -1.685,
+      "mom_favorable_p50": 0.985,
+      "mom_favorable_p75": 2.42,
+      "mom_adverse_p50": 3.081
+    },
+    "3": {
+      "scored": 129,
+      "reversion_win_rate": 0.69,
+      "reversion_close_mean": 1.533,
+      "momentum_win_rate": 0.31,
+      "momentum_close_mean": -1.533,
+      "mom_favorable_p50": 1.281,
+      "mom_favorable_p75": 2.899,
+      "mom_adverse_p50": 3.436
+    },
+    "5": {
+      "scored": 91,
+      "reversion_win_rate": 0.615,
+      "reversion_close_mean": 1.083,
+      "momentum_win_rate": 0.385,
+      "momentum_close_mean": -1.083,
+      "mom_favorable_p50": 1.385,
+      "mom_favorable_p75": 3.75,
+      "mom_adverse_p50": 3.838
+    },
+    "8": {
+      "scored": 65,
+      "reversion_win_rate": 0.462,
+      "reversion_close_mean": -0.516,
+      "momentum_win_rate": 0.538,
+      "momentum_close_mean": 0.516,
+      "mom_favorable_p50": 3.715,
+      "mom_favorable_p75": 6.239,
+      "mom_adverse_p50": 3.925
+    }
+  },
+  "recalibrate": {
+    "horizon": 8,
+    "target_pct": 3.715,
+    "stop_pct": 3.925,
+    "old_target_pct": 5.0,
+    "momentum_bracket": {
+      "n": 65,
+      "win_rate": 0.415,
+      "expectancy_pct": -0.81,
+      "avg_win": 3.112,
+      "avg_loss": -3.596
+    },
+    "note": "conservative: stop assumed to fill first when both touched"
+  }
+}

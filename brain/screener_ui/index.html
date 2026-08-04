@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Scanner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --accent-blue: #38bdf8;
+            --accent-green: #34d399;
+            --accent-red: #fb7185;
+            --accent-purple: #c084fc;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, #020617 0%, var(--bg-dark) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header {
+            width: 100%;
+            padding: 2rem 0;
+            text-align: center;
+            background: rgba(15, 23, 42, 0.5);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
+            margin-bottom: 2rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: var(--text-dim);
+            font-size: 1rem;
+            margin-top: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 2px;
+            background: linear-gradient(to right, transparent, var(--accent-blue), transparent);
+            opacity: 0.5;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 0.5rem;
+        }
+
+        .data-label {
+            color: var(--text-dim);
+        }
+
+        .data-value {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .val-green { color: var(--accent-green); }
+        .val-red { color: var(--accent-red); }
+        .val-blue { color: var(--accent-blue); }
+
+        .target-card {
+            grid-column: 1 / -1;
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.9));
+            text-align: center;
+            border-radius: 24px;
+            padding: 3rem;
+            border: 1px solid var(--accent-blue);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+            animation-delay: 0.2s;
+        }
+
+        .target-card.mode-mean {
+            border-color: var(--accent-purple);
+            box-shadow: 0 0 20px rgba(192, 132, 252, 0.1);
+        }
+
+        .target-card.mode-directional {
+            border-color: var(--accent-green);
+            box-shadow: 0 0 20px rgba(52, 211, 153, 0.1);
+        }
+
+        .target-symbol {
+            font-size: 5rem;
+            font-weight: 800;
+            margin: 1rem 0;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+        }
+
+        .target-reason {
+            font-size: 1.2rem;
+            color: var(--text-dim);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .ranking-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .ranking-table th {
+            text-align: left;
+            padding: 1rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .ranking-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-weight: 600;
+        }
+
+        .ranking-table tr:hover td {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .book-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 1.4rem 0 0.4rem;
+            display: flex;
+            align-items: center;
+            color: var(--text-main);
+        }
+        .book-title:first-child { margin-top: 0; }
+
+        .badge {
+            padding: 2px 12px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-left: 12px;
+            text-transform: uppercase;
+        }
+        .badge-live {
+            color: var(--accent-red);
+            background: rgba(251, 113, 133, 0.15);
+            border: 1px solid var(--accent-red);
+            box-shadow: 0 0 12px rgba(251, 113, 133, 0.35);
+        }
+        .badge-watch {
+            color: #fbbf24;
+            background: rgba(251, 191, 36, 0.12);
+            border: 1px solid #fbbf24;
+        }
+        .empty-book { color: var(--text-dim); padding: 0.2rem 0 0.4rem; font-size: 0.95rem; }
+        .school-line { color: var(--text-dim); font-size: 0.8rem; margin: -0.1rem 0 0.5rem; letter-spacing: 0.3px; }
+        .val-purple { color: var(--accent-purple); }
+
+        .pulse {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent-green);
+            margin-right: 10px;
+            box-shadow: 0 0 10px var(--accent-green);
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(52, 211, 153, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .status-bar {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 0.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+            backdrop-filter: blur(5px);
+        }
+
+        #loading {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 5rem;
+            color: var(--text-dim);
+        }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Antigravity Scanner</h1>
+        <div class="subtitle"><span class="pulse" id="pulse-indicator"></span>LIVE SIGNAL BROADCAST</div>
+    </div>
+
+    <div id="loading">Connecting to Scanner Matrix...</div>
+
+    <div class="container hidden" id="main-content">
+        <!-- Target Signal -->
+        <div class="glass-card target-card" id="target-card">
+            <div class="card-title" id="mode-title">MARKET STATE</div>
+            <div class="target-symbol" id="target-symbol">--</div>
+            <div class="target-reason" id="target-reason">Waiting for signal computation...</div>
+        </div>
+
+        <!-- Volatility State -->
+        <div class="glass-card" style="animation-delay: 0.4s;">
+            <div class="card-title">Volatility Matrix</div>
+            <div class="data-row">
+                <span class="data-label">VIX Z-Score</span>
+                <span class="data-value" id="vix-z">--</span>
+            </div>
+            <div class="data-row">
+                <span class="data-label">VVIX Z-Score</span>
+                <span class="data-value" id="vvix-z">--</span>
+            </div>
+            <div class="data-row">
+                <span class="data-label">Term Structure (Slope)</span>
+                <span class="data-value" id="vx-slope">--</span>
+            </div>
+            <div class="data-row" style="border: none;">
+                <span class="data-label">Condition</span>
+                <span class="data-value val-blue" id="vol-condition">--</span>
+            </div>
+        </div>
+
+        <!-- International Regime -->
+        <div class="glass-card" style="animation-delay: 0.6s;">
+            <div class="card-title">International Regime</div>
+            <div class="target-symbol" style="font-size: 2.5rem; margin: 1.5rem 0;" id="regime-name">--</div>
+            <div class="data-row" style="border: none;">
+                <span class="data-label">Profile</span>
+                <span class="data-value val-purple">Loaded</span>
+            </div>
+        </div>
+
+        <!-- Positions & Signals (from the brain) -->
+        <div class="glass-card" style="grid-column: 1 / -1; animation-delay: 0.8s;">
+            <div class="card-title">Positions &amp; Signals
+                <span style="font-size:0.7rem; letter-spacing:1px; color:var(--text-dim); margin-left:12px;">
+                    <span class="badge badge-live">LIVE</span> = real order sent &nbsp;·&nbsp;
+                    <span class="badge badge-watch">WATCH</span> = would-enter only
+                </span>
+            </div>
+            <div id="books"><div class="empty-book">Waiting for brain state…</div></div>
+        </div>
+
+        <!-- Equity MR candidate ladder (from the scanner) -->
+        <div class="glass-card" style="grid-column: 1 / -1; animation-delay: 1.0s;">
+            <div class="card-title">Equity Mean-Reversion Candidates</div>
+            <table class="ranking-table">
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Price</th>
+                        <th>Z-Score</th>
+                        <th>Slope</th>
+                        <th>BB Width</th>
+                        <th>Confidence</th>
+                    </tr>
+                </thead>
+                <tbody id="ranking-body">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="status-bar">
+        <span>Athena Protocol v2.0</span>
+        <span id="last-update">Last Update: --</span>
+    </div>
+
+    <script>
+        function colorize(val, isInverse=false) {
+            if (val === undefined || val === null) return '--';
+            const num = parseFloat(val);
+            if (isNaN(num)) return val;
+
+            let colorClass = 'val-blue';
+            if (num > 0) colorClass = isInverse ? 'val-red' : 'val-green';
+            if (num < 0) colorClass = isInverse ? 'val-green' : 'val-red';
+
+            return `<span class="${colorClass}">${num > 0 ? '+' : ''}${num.toFixed(2)}</span>`;
+        }
+
+        // ── shared formatting helpers ─────────────────────────────────────────
+        function fix(v, n) {
+            if (v === undefined || v === null || isNaN(v)) return '--';
+            return Number(v).toFixed(n);
+        }
+        function sign(v) {  // signed, coloured (green +, red -)
+            if (v === undefined || v === null || isNaN(v)) return '--';
+            const n = Number(v);
+            const cls = n > 0 ? 'val-green' : (n < 0 ? 'val-red' : '');
+            return `<span class="${cls}">${n > 0 ? '+' : ''}${n.toFixed(2)}</span>`;
+        }
+        function pnl(v, prefix='') {  // P&L: green profit, red loss
+            if (v === undefined || v === null || isNaN(v)) return '--';
+            const n = Number(v);
+            const cls = n > 0 ? 'val-green' : (n < 0 ? 'val-red' : '');
+            return `<span class="${cls}">${n > 0 ? '+' : ''}${prefix}${n.toFixed(2)}</span>`;
+        }
+
+        function bookHtml(name, mode, cols, rows, rowFn, learned) {
+            mode = mode || 'WATCH';
+            const badge = mode === 'LIVE' ? 'badge-live' : 'badge-watch';
+            let h = `<div class="book-title">${name}<span class="badge ${badge}">${mode}</span></div>`;
+            if (learned && learned.trades != null && learned.trades > 0) {
+                const rec = learned.recommend_enable
+                    ? ' · <span class="val-green">✓ consider live</span>' : '';
+                h += `<div class="school-line">school: ${learned.trades} trades · WR ${fix(learned.win_rate,0)}% ` +
+                     `· PF ${fix(learned.profit_factor,2)} · size ×${fix(learned.size_mult,2)} ` +
+                     `· minConf ${fix(learned.min_confidence,2)}${rec}</div>`;
+            }
+            if (!rows || rows.length === 0) {
+                h += `<div class="empty-book">(no open positions)</div>`;
+                return h;
+            }
+            h += '<table class="ranking-table"><thead><tr>' +
+                 cols.map(c => `<th>${c}</th>`).join('') + '</tr></thead><tbody>';
+            rows.forEach(p => {
+                h += '<tr>' + rowFn(p).map(c => `<td>${c}</td>`).join('') + '</tr>';
+            });
+            h += '</tbody></table>';
+            return h;
+        }
+
+        async function fetchBrain() {
+            try {
+                const res = await fetch('/api/brain');
+                const d = await res.json();
+                const el = document.getElementById('books');
+                if (d.error) { el.innerHTML = `<div class="empty-book">${d.error}</div>`; return; }
+                const bm = d.books_mode || {};
+                const bl = d.books_learned || {};
+                const defMode = d.trading_enabled ? 'LIVE' : 'WATCH';
+                let html = '';
+                html += bookHtml('VIX Mean-Reversion', bm['VIX-MR'] || defMode,
+                    ['Side','Strike','Expiry','EntryVIX','EntryZ','Held(m)','PnL(VIX)'],
+                    d.positions || [],
+                    p => [`<span style="color:var(--accent-blue)">${p.side}</span>`, fix(p.strike,1), p.expiry,
+                          fix(p.entry_vix,2), sign(p.entry_zscore), fix(p.held_min,1), pnl(p.pnl_vix)],
+                    bl['VIX-MR']);
+                html += bookHtml('Equity Mean-Reversion', bm['EQUITY'] || 'WATCH',
+                    ['Symbol','Qty','Entry','Cur','EntryZ','CurZ','Held(m)','PnL($)'],
+                    d.equity_positions || [],
+                    p => [`<span style="color:var(--accent-blue)">${p.symbol}</span>`, p.qty, '$'+fix(p.entry_price,2),
+                          '$'+fix(p.cur_price,2), sign(p.entry_z), (p.cur_z==null?'--':sign(p.cur_z)),
+                          fix(p.held_min,1), pnl(p.pnl_usd,'$')],
+                    bl['EQUITY']);
+                html += bookHtml('VIX Trend-Following', bm['VIX-TREND'] || 'WATCH',
+                    ['Side','Strike','Expiry','EntryVIX','CurVIX','Fav(pts)','Peak','Held(m)'],
+                    d.vix_trend_positions || [],
+                    p => [`<span style="color:var(--accent-blue)">${p.side}</span>`, fix(p.strike,1), p.expiry,
+                          fix(p.entry_vix,2), fix(p.cur_vix,2), pnl(p.favorable_pts), fix(p.peak_favorable,2),
+                          fix(p.held_min,1)],
+                    bl['VIX-TREND']);
+                el.innerHTML = html;
+            } catch (err) {
+                console.error("Error fetching brain state:", err);
+            }
+        }
+
+        async function fetchData() {
+            try {
+                const res = await fetch('/api/state');
+                const data = await res.json();
+                
+                if (data.error) {
+                    console.warn(data.error);
+                    return;
+                }
+
+                document.getElementById('loading').classList.add('hidden');
+                document.getElementById('main-content').classList.remove('hidden');
+
+                // Update Volatility Matrix
+                document.getElementById('vix-z').innerHTML = colorize(data.vix_z, true);
+                document.getElementById('vvix-z').innerHTML = colorize(data.vvix_z, true);
+                document.getElementById('vx-slope').innerHTML = colorize(data.vx_slope);
+                
+                const isMean = data.market_state === 'VIX_MEAN_REVERTING';
+                document.getElementById('vol-condition').textContent = isMean ? 'Mean Reverting' : 'Directional Trend';
+                document.getElementById('vol-condition').className = `data-value ${isMean ? 'val-purple' : 'val-green'}`;
+
+                // Update Regime
+                document.getElementById('regime-name').textContent = data.regime.replace(/_/g, ' ');
+
+                // Update Target Card
+                const tCard = document.getElementById('target-card');
+                tCard.className = `glass-card target-card ${isMean ? 'mode-mean' : 'mode-directional'}`;
+                
+                document.getElementById('mode-title').textContent = isMean ? 'TARGET: VOLATILITY FADE' : 'TARGET: TREND FOLLOWER';
+                
+                if (data.target) {
+                    document.getElementById('target-symbol').textContent = data.target.symbol;
+                    document.getElementById('target-reason').innerHTML = `
+                        ${data.target.reason}<br>
+                        <span style="font-size: 0.9rem; margin-top: 10px; display: block; color: var(--accent-blue);">
+                            Current Price: $${data.target.price.toFixed(2)}
+                        </span>
+                    `;
+                } else {
+                    document.getElementById('target-symbol').textContent = 'STANDBY';
+                    document.getElementById('target-reason').textContent = 'No prime setups matching regime profile.';
+                }
+
+                // Update Ranking Table
+                const tbody = document.getElementById('ranking-body');
+                tbody.innerHTML = '';
+                if (data.ranking && data.ranking.length > 0) {
+                    data.ranking.forEach(c => {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `
+                            <td style="color: var(--accent-blue);">${c.symbol}</td>
+                            <td>$${fix(c.price,2)}</td>
+                            <td>${colorize(c.z_score)}</td>
+                            <td>${colorize(c.slope)}</td>
+                            <td>${fix(c.bb_width,2)}</td>
+                            <td>${fix(c.confidence,2)}</td>
+                        `;
+                        tbody.appendChild(tr);
+                    });
+                } else {
+                    tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; color: var(--text-dim);">No oversold-but-stabilising candidates right now.</td></tr>';
+                }
+
+                // Status
+                const date = new Date(data.timestamp);
+                document.getElementById('last-update').textContent = `Last Update: ${date.toLocaleTimeString()}`;
+
+            } catch (err) {
+                console.error("Error fetching state:", err);
+            }
+        }
+
+        // Poll every 2 seconds
+        setInterval(fetchData, 2000);
+        setInterval(fetchBrain, 2000);
+        fetchData();
+        fetchBrain();
+    </script>
+</body>
+</html>

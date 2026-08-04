@@ -1,0 +1,22 @@
+{
+  "window_sec": 168,
+  "bars": 1022,
+  "buy": {
+    "side": "BUY@bid",
+    "trades_in_window": 1,
+    "fills": 0,
+    "hit_rate_of_trades": 0.0,
+    "entry_capture_$per_contract": null,
+    "net_after_adverse_$per_contract": null,
+    "pct_kept_edge": null
+  },
+  "sell": {
+    "side": "SELL@ask",
+    "trades_in_window": 1,
+    "fills": 0,
+    "hit_rate_of_trades": 0.0,
+    "entry_capture_$per_contract": null,
+    "net_after_adverse_$per_contract": null,
+    "pct_kept_edge": null
+  }
+}

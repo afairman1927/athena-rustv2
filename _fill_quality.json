@@ -1,0 +1,13 @@
+{
+  "ticks_in_stream": 1037,
+  "attempts": 342,
+  "fills": 1,
+  "fill_rate": 0.003,
+  "edge_vs_mid_mean": -0.005,
+  "edge_vs_mid_$per_contract": -0.5,
+  "post_fill_edge_mean": -0.005,
+  "net_capture_$per_contract": -0.5,
+  "pct_fills_kept_edge": 0.0,
+  "verdict": "~BREAKEVEN after adverse selection (spread captured ~= picked off)",
+  "stream": "_quote_stream/ibkr_SPY_748C_20260724.jsonl"
+}

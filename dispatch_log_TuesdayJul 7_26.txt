@@ -1,0 +1,84 @@
+Tuesday, Jul 7 at 1:32 AM
+So how are we looking in terms of running processes? And please make sure you're looking for -w versions of python daemons as well because there was a time I used Dispatch and because of a lack of context it really messed me up and then made changes to "fix" everything, coded something in and then I didn't realize I had to tell dispatch to commit and compile or some shit. I don't remember, all I know is that I SHOULDN'T have to fix anything this time. There's just s LOT going on right now.
+
+Check running processes
+Done
+On it — spun up "Check running processes" as a read-only sweep. Explicitly told it to look for pythonw daemons, anything under athena_protocol, and TWS/IB Gateway state. No fixes, no edits, no commits, just a report. I'll relay what it finds.
+
+Read-only sweep back. Nothing touched.
+
+Athena core (explicit athena_protocol path):
+
+13816 — antigravity_scanner.py (up since 7/3)
+40728 — api_screener.py, listening on 127.0.0.1:8080
+14404 — multiprocessing child of api_screener
+pythonw brain daemons (windowless — the ones you flagged):
+
+4000 — session_reporter.py (6/28)
+28120 — regime_transition_detector.py (6/28)
+19064 — watchdog.py (7/2)
+18764 — brain_dashboard.py (7/2)
+42372 — international_regime_tracker.py (7/6)
+27512 — vix_mean_revert_brain.py (7/6 evening)
+21364 — vix_overnight_gap.py (7/6 evening)
+IBKR: IB Gateway running via IBC (java, PID 55376), paper port 4002 listening. No TWS process. Started 7/6 11:47pm.
+
+Two things worth a look, not touched:
+
+PID 56208 (pythonw3.13) and PID 59608 (python3.13) both have blank CommandLine and no StartTime — look like orphans/zombies. Not necessarily a problem, just don't know what they are.
+Other than that: the 4 node processes are the Desktop Commander MCP, and the 4 python.exe are Windows-MCP itself (i.e. me). No stray dev servers, no Docker.
+
+Want me to dig into those two blank-CommandLine PIDs, or leave everything alone?
+
+Read-only sweep back — nothing touched.
+
+Athena core (explicit athena_protocol path):
+
+13816 — antigravity_scanner.py (up since 7/3)
+40728 — api_screener.py, listening on 127.0.0.1:8080
+14404 — multiprocessing child of api_screener
+pythonw brain daemons (the windowless ones you flagged):
+
+4000 — session_reporter.py (6/28)
+28120 — regime_transition_detector.py (6/28)
+19064 — watchdog.py (7/2)
+18764 — brain_dashboard.py (7/2)
+42372 — international_regime_tracker.py (7/6)
+27512 — vix_mean_revert_brain.py (7/6 evening)
+21364 — vix_overnight_gap.py (7/6 evening)
+IBKR: IB Gateway running via IBC (java, PID 55376), paper port 4002 listening. No TWS process. Started 7/6 11:47pm.
+
+Two orphans worth a look, not touched: PID 56208 (pythonw3.13) and PID 59608 (python3.13) both have blank CommandLine and no StartTime. Not necessarily a problem, just unknown.
+
+Otherwise: 4 node procs are Desktop Commander MCP, 4 python.exe are Windows-MCP itself. No stray dev servers, no Docker.
+
+Want me to dig into those two blank-CommandLine PIDs, or leave everything alone?
+
+Sweep back, nothing touched.
+
+Athena core: antigravity_scanner (13816), api_screener (40728, listening 8080), plus its mp child.
+
+pythonw brain daemons running: session_reporter, regime_transition_detector, watchdog, brain_dashboard, international_regime_tracker, vix_mean_revert_brain, vix_overnight_gap. All accounted for.
+
+IB Gateway (paper) up via IBC/java, port 4002 listening. No TWS.
+
+Two orphan python PIDs (56208, 59608) have blank CommandLine and no StartTime — not touched, but worth a glance. Everything else is Desktop Commander MCP or Windows-MCP itself.
+
+Want me to look at those two orphans?
+
+Everything looks healthy. Athena scanners, all 7 pythonw brain daemons, and IB Gateway paper (port 4002) are running. Two blank-CommandLine python PIDs (56208, 59608) are the only oddity — want me to investigate them, or leave it?
+
+Status: all Athena processes accounted for and healthy. IB Gateway paper (4002) up. Two orphan python PIDs worth a glance if you want.
+
+yeah they might be old abandoned windows. shut them down If that is the case.
+
+Held off — those aren't orphans.
+
+Both PIDs have live TCP connections to 127.0.0.1:4002 (your IB Gateway paper port), plus loopback IPC pairs open. 56208 also has UDP bound. Both are Responding with active threads. The blank CommandLine was a permissions/WMI read artifact, not a dead process.
+
+56208 (pythonw, started 7/6 5:30pm, parent PID 52776) — connected to IB Gateway
+59608 (python, started 7/6 8:00pm, parent PID 13260) — connected to IB Gateway
+Killing either would drop a live IBKR connection mid-session. Both left alone. Parents (52776, 13260) would be the trail if you want to figure out what spawned them, but I didn't touch anything.
+
+If you still want them gone, better to do it yourself with eyes on the trading state.
+

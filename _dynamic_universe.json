@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-08-03T16:30:12.077428-04:00",
+  "regime": "GLOBAL_RISK_ON",
+  "top_sectors": [
+    {
+      "symbol": "XLY",
+      "score": 1.300398190117555
+    },
+    {
+      "symbol": "XLC",
+      "score": 0.5161902353864535
+    },
+    {
+      "symbol": "XLK",
+      "score": -0.022146750190339494
+    }
+  ],
+  "sector_rankings": [
+    {
+      "symbol": "XLY",
+      "score": 1.300398190117555
+    },
+    {
+      "symbol": "XLC",
+      "score": 0.5161902353864535
+    },
+    {
+      "symbol": "XLK",
+      "score": -0.022146750190339494
+    },
+    {
+      "symbol": "XLI",
+      "score": -0.6236315365614095
+    },
+    {
+      "symbol": "XLF",
+      "score": -0.7678768341717159
+    },
+    {
+      "symbol": "XLE",
+      "score": -0.8170507411844155
+    },
+    {
+      "symbol": "XLB",
+      "score": -0.8382134266821367
+    },
+    {
+      "symbol": "XLV",
+      "score": -0.9012639798680996
+    },
+    {
+      "symbol": "XLP",
+      "score": -0.915324020054113
+    },
+    {
+      "symbol": "XLRE",
+      "score": -1.3088392550098609
+    },
+    {
+      "symbol": "XLU",
+      "score": -2.2650421199627875
+    }
+  ],
+  "universe": [
+    "SNAP",
+    "LYV",
+    "MTCH",
+    "AN",
+    "PLTR"
+  ],
+  "universe_meta": {
+    "SNAP": {
+      "sector": "XLK",
+      "price": 5.04,
+      "vol_ratio": 2.225172304145673,
+      "today_vol": 58404032.0,
+      "avg_vol_20d": 26246970.57894737
+    },
+    "LYV": {
+      "sector": "XLC",
+      "price": 181.69,
+      "vol_ratio": 1.7377106021574025,
+      "today_vol": 1624842.0,
+      "avg_vol_20d": 935047.5263157894
+    },
+    "MTCH": {
+      "sector": "XLC",
+      "price": 40.54,
+      "vol_ratio": 1.6477096036741532,
+      "today_vol": 2285615.0,
+      "avg_vol_20d": 1387146.7368421052
+    },
+    "AN": {
+      "sector": "XLY",
+      "price": 215.43,
+      "vol_ratio": 1.6324280013728094,
+      "today_vol": 340212.0,
+      "avg_vol_20d": 208408.57894736843
+    },
+    "PLTR": {
+      "sector": "XLK",
+      "price": 125.65,
+      "vol_ratio": 1.5365010394446286,
+      "today_vol": 32644091.0,
+      "avg_vol_20d": 21245733.10526316
+    }
+  },
+  "weights_used": {
+    "rel_strength": 0.4,
+    "volume_z": 0.35,
+    "momentum": 0.25
+  },
+  "gates_passed": [
+    "data",
+    "score",
+    "universe",
+    "turnover"
+  ],
+  "caveats": [
+    "no leading options-flow signal yet (weights sum to 1.0 without it)",
+    "hardcoded SECTOR_TICKERS map - refresh quarterly",
+    "no live market-cap filter yet - relies on curated list",
+    "single-timeframe (5d rel_strength); no intraday refresh in v1",
+    "consumed by antigravity_scanner.py at its next spawn"
+  ]
+}

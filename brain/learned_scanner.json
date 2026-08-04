@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "updated": "2026-08-03T20:57:32.517142+00:00",
+  "books": {
+    "EQUITY": {
+      "size_mult": 1.499,
+      "min_confidence": 0.649,
+      "recommend_enable": true,
+      "overall": {
+        "trades": 729,
+        "win_rate": 55.8,
+        "avg_pnl_pct": 0.0006,
+        "total_pnl_pct": 0.4446,
+        "total_pnl": 189.79,
+        "profit_factor": 2.31
+      },
+      "by_regime": {
+        "GLOBAL_DECOUPLE": {
+          "trades": 14,
+          "win_rate": 42.9,
+          "avg_pnl_pct": 0.0007,
+          "total_pnl_pct": 0.0094,
+          "total_pnl": 4.85,
+          "profit_factor": 1.38
+        },
+        "GLOBAL_RISK_ON": {
+          "trades": 715,
+          "win_rate": 56.1,
+          "avg_pnl_pct": 0.0006,
+          "total_pnl_pct": 0.4352,
+          "total_pnl": 184.94,
+          "profit_factor": 2.38
+        }
+      },
+      "updated": "2026-08-03T20:57:32.516683+00:00",
+      "rationale": {
+        "size": "winning (WR 56%, PF 2.31) -> size up",
+        "conf": "middling -> drift to mid"
+      }
+    },
+    "VIX-TREND": {
+      "size_mult": 0.501,
+      "min_confidence": 0.849,
+      "recommend_enable": false,
+      "overall": {
+        "trades": 23,
+        "win_rate": 13.0,
+        "avg_pnl_pct": 0.1714,
+        "total_pnl_pct": 3.9429,
+        "total_pnl": 0.79,
+        "profit_factor": 2.87
+      },
+      "by_regime": {
+        "GLOBAL_DECOUPLE": {
+          "trades": 2,
+          "win_rate": 50.0,
+          "avg_pnl_pct": 0.0041,
+          "total_pnl_pct": 0.0082,
+          "total_pnl": -0.06,
+          "profit_factor": 1.07
+        },
+        "GLOBAL_RISK_ON": {
+          "trades": 21,
+          "win_rate": 9.5,
+          "avg_pnl_pct": 0.1874,
+          "total_pnl_pct": 3.9348,
+          "total_pnl": 0.86,
+          "profit_factor": 2.98
+        }
+      },
+      "updated": "2026-08-03T20:57:32.516949+00:00",
+      "rationale": {
+        "size": "losing (WR 13%, PF 2.87) -> size down",
+        "conf": "losing -> raise the bar (be pickier) toward 0.85"
+      }
+    }
+  },
+  "history": [
+    {
+      "ts": "2026-07-08T20:20:01.022144+00:00",
+      "changes": [
+        "EQUITY: size 1.00->1.15, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:21:02.947896+00:00",
+      "changes": [
+        "EQUITY: size 1.15->1.25, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:27:32.596381+00:00",
+      "changes": [
+        "EQUITY: size 1.25->1.33, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:30:03.708082+00:00",
+      "changes": [
+        "EQUITY: size 1.33->1.38, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:32:33.072333+00:00",
+      "changes": [
+        "EQUITY: size 1.38->1.42, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:37:32.473559+00:00",
+      "changes": [
+        "EQUITY: size 1.42->1.44, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:42:32.608064+00:00",
+      "changes": [
+        "EQUITY: size 1.44->1.46, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:47:32.786061+00:00",
+      "changes": [
+        "EQUITY: size 1.46->1.47, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:52:32.681273+00:00",
+      "changes": [
+        "EQUITY: size 1.47->1.48, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-08T20:57:32.312584+00:00",
+      "changes": [
+        "EQUITY: size 1.48->1.49, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T13:35:01.605171+00:00",
+      "changes": [
+        "EQUITY: size 1.49->1.49, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T13:35:01.655292+00:00",
+      "changes": [
+        "EQUITY: size 1.49->1.49, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T20:20:02.197759+00:00",
+      "changes": [
+        "EQUITY: size 1.49->1.50, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T20:21:02.917532+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T20:27:32.663243+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-09T20:30:03.356367+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.45->0.45"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:20:03.619722+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.45->0.51"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:21:09.513980+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.51->0.55"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:27:32.587868+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.55->0.58"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:30:03.897717+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.58->0.60"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:32:32.547602+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.60->0.62"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:37:32.929470+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.62->0.63"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:42:32.907246+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.63->0.63"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:47:32.867577+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.63->0.64"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:52:32.730572+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.64->0.64"
+      ]
+    },
+    {
+      "ts": "2026-07-16T20:57:32.875754+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.64->0.64"
+      ]
+    },
+    {
+      "ts": "2026-07-17T13:35:00.090771+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.64->0.65"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:20:02.091217+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.65->0.65",
+        "VIX-TREND: size 1.00->0.85, minConf 0.45->0.57"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:21:10.006784+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.65->0.65",
+        "VIX-TREND: size 0.85->0.74, minConf 0.57->0.65"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:27:32.649829+00:00",
+      "changes": [
+        "EQUITY: size 1.50->1.50, minConf 0.65->0.65",
+        "VIX-TREND: size 0.74->0.67, minConf 0.65->0.71"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:30:04.096761+00:00",
+      "changes": [
+        "VIX-TREND: size 0.67->0.62, minConf 0.71->0.75"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:32:33.101497+00:00",
+      "changes": [
+        "VIX-TREND: size 0.62->0.58, minConf 0.75->0.78"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:37:32.464222+00:00",
+      "changes": [
+        "VIX-TREND: size 0.58->0.56, minConf 0.78->0.80"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:42:32.402033+00:00",
+      "changes": [
+        "VIX-TREND: size 0.56->0.54, minConf 0.80->0.82"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:47:32.964412+00:00",
+      "changes": [
+        "VIX-TREND: size 0.54->0.53, minConf 0.82->0.83"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:52:32.492274+00:00",
+      "changes": [
+        "VIX-TREND: size 0.53->0.52, minConf 0.83->0.83"
+      ]
+    },
+    {
+      "ts": "2026-07-17T20:57:32.641442+00:00",
+      "changes": [
+        "VIX-TREND: size 0.52->0.51, minConf 0.83->0.84"
+      ]
+    },
+    {
+      "ts": "2026-07-18T20:21:10.505268+00:00",
+      "changes": [
+        "VIX-TREND: size 0.51->0.51, minConf 0.84->0.84"
+      ]
+    },
+    {
+      "ts": "2026-07-20T13:35:05.209145+00:00",
+      "changes": [
+        "VIX-TREND: size 0.51->0.51, minConf 0.84->0.84"
+      ]
+    },
+    {
+      "ts": "2026-07-20T20:20:01.525402+00:00",
+      "changes": [
+        "VIX-TREND: size 0.51->0.51, minConf 0.84->0.85"
+      ]
+    },
+    {
+      "ts": "2026-07-20T20:21:05.639410+00:00",
+      "changes": [
+        "VIX-TREND: size 0.51->0.50, minConf 0.85->0.85"
+      ]
+    },
+    {
+      "ts": "2026-07-20T20:27:32.881331+00:00",
+      "changes": [
+        "VIX-TREND: size 0.50->0.50, minConf 0.85->0.85"
+      ]
+    },
+    {
+      "ts": "2026-07-20T20:30:03.755095+00:00",
+      "changes": [
+        "VIX-TREND: size 0.50->0.50, minConf 0.85->0.85"
+      ]
+    },
+    {
+      "ts": "2026-07-20T20:32:33.348362+00:00",
+      "changes": [
+        "VIX-TREND: size 0.50->0.50, minConf 0.85->0.85"
+      ]
+    }
+  ]
+}

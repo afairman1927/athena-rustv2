@@ -1,0 +1,77 @@
+# ============================================================================
+#  Athena RUSTv2 .gitignore
+#  Goal: commit SOURCE only. Keep runtime state, logs, build artifacts,
+#  secrets, and large data snapshots OUT of version control.
+# ============================================================================
+
+# ---- Secrets / environment (NEVER commit) ---------------------------------
+.env
+.env.*
+!.env.example
+!.env.gateway.example
+
+# ---- Python bytecode / caches ---------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# ---- Launcher stdout/stderr redirects (prefix _, any name) ----------------
+_*.log
+_*.err
+_*.out
+_*.err.prev
+_*.log.prev
+
+# ---- Runtime state mirrors & pid/lock files -------------------------------
+# (schemas live in brain/*_profile.py; these files are regenerated live)
+_*_state.json
+_vix_bb_history.json
+_watchdog.pid
+_watchdog_state.json
+intl_regime_profile.json
+regime_transition_forecast.json
+brain/learned_overrides.json
+brain/learned_params.json
+brain/premarket_candidates.json
+BRAIN_STATUS.html
+_ibkr_chain_audit.json
+ib_perms.txt
+
+# ---- Editor / pre-edit backups --------------------------------------------
+*.bak
+*.bak_*
+*.bak.*
+*.orig
+*~
+
+# ---- Ad-hoc one-shot probe / diagnostic scripts (prefix _) ----------------
+_*.py
+
+# ---- Rust build output (1.1 GB — source is sniper/src + Cargo.*) ----------
+sniper/target/
+
+# ---- Mean-reversion screener journals (runtime, additive) -----------------
+mean_reversion_journal.jsonl
+mean_reversion_triggers.jsonl
+
+# ---- Generated reports / snapshots / archives / large data ----------------
+_archive_stale/
+_school_archive/
+School/
+EOD_Snaps/
+reports/
+backtest_results/
+brain/backtest_results/
+*.png
+*.jpg
+*.jpeg
+
+# ---- Nested git worktrees (do not recurse into linked worktrees) ----------
+.claude/worktrees/
+
+# ---- OS cruft -------------------------------------------------------------
+Thumbs.db
+.DS_Store

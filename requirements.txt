@@ -1,0 +1,16 @@
+# IB API — ib_async is the maintained successor to ib_insync (author passed
+# away 2024; ib_insync frozen at 0.9.86). brain/ib_conn.py prefers ib_async
+# and falls back to ib_insync if it isn't installed yet, so nothing breaks
+# mid-migration. Install: INSTALL_IB_ASYNC.bat (targets the stack's python).
+ib_async>=2.1.0
+msgpack
+numpy
+polars
+python-dotenv
+requests
+websockets
+yfinance
+# live dashboard API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+psutil>=6.0.0

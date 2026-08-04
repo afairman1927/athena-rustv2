@@ -1,0 +1,84 @@
+{
+  "overrides": [
+    {
+      "id": "premarket-1",
+      "ticker": "SOXS",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=131% 3x lev",
+      "priority": 90,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "premarket-2",
+      "ticker": "JDST",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=118% 3x lev",
+      "priority": 89,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "premarket-3",
+      "ticker": "LABD",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=110% 3x lev",
+      "priority": 88,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "premarket-4",
+      "ticker": "DUST",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=103% 3x lev",
+      "priority": 87,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "premarket-5",
+      "ticker": "UVXY",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=114% 2x lev",
+      "priority": 86,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "premarket-6",
+      "ticker": "ZSL",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Premarket scan: vol=113% 2x lev",
+      "priority": 85,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "override-1777540495484-uuq135",
+      "ticker": "XND",
+      "side_bias": "neutral",
+      "expiry": "ODTE",
+      "thesis": "QQQ Micro Non Leveraged Index Options",
+      "priority": 50,
+      "pinned": true,
+      "lane": "override"
+    },
+    {
+      "id": "manual-tqqq",
+      "ticker": "TQQQ",
+      "side_bias": "both",
+      "expiry": "",
+      "thesis": "Manual pin for existing positions",
+      "priority": 100,
+      "pinned": false,
+      "lane": "override"
+    }
+  ]
+}

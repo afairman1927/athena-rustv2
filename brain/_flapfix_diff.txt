@@ -1,0 +1,84 @@
+--- BEFORE
++++ AFTER
+@@ -345,7 +345,14 @@
+     TLT_FIRM_BID    =  0.005
+     UUP_FIRM        =  0.003
+     UUP_STRESS_Z    =  1.50      # z-score, not return
+-    DISPERSION_THRESH = 0.012    # 1.2% spread between best/worst region
++    # GLOBAL_DECOUPLE dispersion band — Schmitt trigger (2026-07-07). A single
++    # bare threshold made the regime chatter every time regional dispersion
++    # grazed 1.2% (RISK_ON<->DECOUPLE ~2.6k flips/day). Now: LATCH into DECOUPLE
++    # once dispersion >= ENTER, and stay there until it falls below EXIT. The
++    # dead-band between the two is where the flap used to live.
++    DISPERSION_ENTER  = float(os.getenv("ATHENA_INTL_DISPERSION_ENTER", "0.012"))  # enter DECOUPLE at 1.2% spread
++    DISPERSION_EXIT   = float(os.getenv("ATHENA_INTL_DISPERSION_EXIT",  "0.008"))  # hold until spread < 0.8%
++    DISPERSION_THRESH = DISPERSION_ENTER   # back-compat alias (unused by rules)
+     DEFAULT_HYSTERESIS_LEN = 3
+ 
+     def __init__(self, hysteresis_len: int = DEFAULT_HYSTERESIS_LEN,
+@@ -356,6 +363,10 @@
+         # Last regime classified while the tape was NOT in the noise floor.
+         # Flat tape holds this instead of flip-flopping on quantisation noise.
+         self._last_stable: IntlRegime = IntlRegime.UNKNOWN
++        # GLOBAL_DECOUPLE Schmitt-trigger latch (2026-07-07). True while the
++        # dispersion regime is engaged; only clears when dispersion drops below
++        # DISPERSION_EXIT. See _raw_classify.
++        self._decouple_latched: bool = False
+ 
+     # ── Public API ──────────────────────────────────────────────────────────
+ 
+@@ -476,6 +487,15 @@
+                     break
+         dispersion = (max(region_returns) - min(region_returns)) if len(region_returns) >= 3 else 0.0
+ 
++        # Schmitt-trigger latch for GLOBAL_DECOUPLE (2026-07-07). Enter above
++        # ENTER, hold until below EXIT; in the dead-band we keep the prior
++        # state. This is what stops dispersion grazing the line from flapping
++        # RISK_ON<->DECOUPLE. Updated every pass, before the decision tree.
++        if dispersion >= self.DISPERSION_ENTER:
++            self._decouple_latched = True
++        elif dispersion < self.DISPERSION_EXIT:
++            self._decouple_latched = False
++
+         # Fast-danger signals — computed every pass, kept OUT of the noise-floor
+         # / degenerate return-set so they can never be masked by it.
+         vol_spike, vol_ratio = self._vol_spike(syms)
+@@ -495,6 +515,7 @@
+             "emb_ret_n":    round(emb, 5),
+             "gld_ret_n":    round(gld, 5),
+             "dispersion":   round(dispersion, 5),
++            "decouple_latched": self._decouple_latched,
+             "vol_ratio":    vol_ratio,
+             "vol_spike":    vol_spike,
+             "corr_eq_usd":  (round(corr_eq_usd, 3) if corr_eq_usd is not None else None),
+@@ -538,8 +559,8 @@
+                 and eem <= self.EQ_RED and emb <= self.CREDIT_RED):
+             return IntlRegime.USD_STRESS, evidence
+ 
+-        # 4. GLOBAL_DECOUPLE — regional dispersion
+-        if dispersion >= self.DISPERSION_THRESH:
++        # 4. GLOBAL_DECOUPLE — regional dispersion (hysteresis-latched, see above)
++        if self._decouple_latched:
+             return IntlRegime.GLOBAL_DECOUPLE, evidence
+ 
+         # 5. RECOVERY_RALLY — credit + EM bid while USD soft, but EFA still
+@@ -955,7 +976,18 @@
+                 # than holding a now-stale tradeable regime for 90 more seconds.
+                 regime_changed = (regime != self.current_regime)
+                 fail_closed    = (regime is IntlRegime.UNKNOWN)
+-                escalating     = rank(regime) > rank(self.current_regime)
++                # Only a DANGER-grade escalation bypasses the dwell gate: a hard
++                # trigger (vol spike / synchronized selloff / correlation break)
++                # or a jump into a high-stress rank (USD_STRESS and worse).
++                # 2026-07-07: previously ANY rank increase bypassed dwell, which
++                # let GLOBAL_DECOUPLE (rank 2, not a danger regime) fast-lane in
++                # and then thrash against RISK_ON. Soft mid-rank regimes now
++                # respect the dwell in BOTH directions; genuine kill events still
++                # ratchet in instantly via hard_trigger / STRESS_RANK_FAST.
++                hard_trigger   = bool(evidence.get("hard_trigger"))
++                escalating     = (rank(regime) > rank(self.current_regime)
++                                  and (hard_trigger
++                                       or rank(regime) >= STRESS_RANK_FAST))
+                 dwell_ok = (now - self._regime_committed_ts) >= MIN_DWELL_SEC
+ 
+                 # Escalation into a higher-stress regime bypasses the dwell —

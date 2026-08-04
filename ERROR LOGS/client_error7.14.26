@@ -1,0 +1,937 @@
+﻿[ArAdjustment [[CASH_DIVIDENDS Dividend: [20190815], [0.25], [USD], [20190731], [20190816], [20190830], [R],[null], CASH_DIVIDENDS Dividend: [20191114], [0.25], [USD], [20191029], [20191115], [20191129], [R],[null], CASH_DIVIDENDS Dividend: [20200213], [0.25], [USD], [20200207], [20200214], [20200228], [R],[null], CASH_DIVIDENDS Dividend: [20200514], [0.25], [USD], [20200428], [20200515], [20200529], [R],[null], CASH_DIVIDENDS Dividend: [20200813], [0.25], [USD], [20200728], [20200814], [20200828], [R],[null], CASH_DIVIDENDS Dividend: [20201112], [0.25], [USD], [20201029], [20201113], [20201127], [R],[null], CASH_DIVIDENDS Dividend: [20210218], [0.25], [USD], [20210209], [20210219], [20210305], [R],[null], CASH_DIVIDENDS Dividend: [20210513], [0.25], [USD], [20210428], [20210514], [20210528], [R],[null], CASH_DIVIDENDS Dividend: [20210812], [0.35], [USD], [20210727], [20210813], [20210827], [R],[null], CASH_DIVIDENDS Dividend: [20211118], [0.35], [USD], [20211102], [20211119], [20211203], [R],[null], CASH_DIVIDENDS Dividend: [20220217], [0.35], [USD], [20220208], [20220218], [20220304], [R],[null], CASH_DIVIDENDS Dividend: [20220512], [0.35], [USD], [20220425], [20220513], [20220527], [R],[null], CASH_DIVIDENDS Dividend: [20220811], [0.36], [USD], [20220727], [20220812], [20220826], [R],[null], CASH_DIVIDENDS Dividend: [20221117], [0.36], [USD], [20221026], [20221118], [20221202], [R],[null], CASH_DIVIDENDS Dividend: [20230216], [0.36], [USD], [20230206], [20230217], [20230303], [R],[null], CASH_DIVIDENDS Dividend: [20230511], [0.36], [USD], [20230502], [20230512], [20230526], [R],[null], CASH_DIVIDENDS Dividend: [20230810], [0.36], [USD], [20230731], [20230811], [20230825], [R],[null], CASH_DIVIDENDS Dividend: [20231116], [0.37], [USD], [20231027], [20231117], [20231201], [R],[null], CASH_DIVIDENDS Dividend: [20240215], [0.37], [USD], [20240205], [20240216], [20240301], [R],[null], CASH_DIVIDENDS Dividend: [20240515], [0.37], [USD], [20240501], [20240516], [20240531], [R],[null], CASH_DIVIDENDS Dividend: [20240816], [0.37], [USD], [20240801], [20240816], [20240830], [R],[null], CASH_DIVIDENDS Dividend: [20241115], [0.38], [USD], [20241031], [20241115], [20241129], [R],[null], CASH_DIVIDENDS Dividend: [20250214], [0.38], [USD], [20250205], [20250214], [20250228], [R],[null], CASH_DIVIDENDS Dividend: [20250515], [0.38], [USD], [20250501], [20250515], [20250530], [R],[null], CASH_DIVIDENDS Dividend: [20250814], [0.38], [USD], [20250731], [20250814], [20250829], [R],[null], CASH_DIVIDENDS Dividend: [20251113], [0.42], [USD], [20251031], [20251113], [20251128], [R],[null], CASH_DIVIDENDS Dividend: [20260220], [0.42], [USD], [20260205], [20260220], [20260306], [R],[null], CASH_DIVIDENDS Dividend: [20260514], [0.42], [USD], [20260430], [20260514], [20260529], [R],[null]]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]]
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjProc[q:adjustments415;;WAL@SMART Trades;;1;;true;;0;;I p:null ch:0] | Start chain
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments415@7ca42f29 | -4-1/8 Transmitting | q(adjustments415;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf416@501f8072 | Incoming | q(adjustments415;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | cf416;;WAL@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf416@501f8072 | -4-1/8 Transmitting | q(cf416;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf416@501f8072 | Routed | q(cf416;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | adjustments415;;WAL@SMART Trades;;1;;true;;0;;I | adjustments415@7ca42f29
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments415@7ca42f29 | Routed | q(adjustments415;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | indicativeData414;;WAL@SMART Trades;;1;;true;;0;;I | indicativeData414@4db62b17
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData414@4db62b17 | Routed | q(indicativeData414;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | agg413;;WAL@SMART Trades;;1;;true;;0;;I | agg413@3d1a7edd
+2026-07-14 00:52:43.343 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg413@3d1a7edd | Routed | q(agg413;;WAL@SMART Trades;;1;;true;;0;;I 35090283@BEST STK src:Trades e:20260714-04:52:42 len:2 y step:1 day +useRTH +delay) | 104;;WAL@SMART Trades;;1;;true;;0;;I | hmdscore.V@420f9a7d
+2026-07-14 00:52:43.393 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf416@501f8072 | Done | cf416;;WAL@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments415@7ca42f29 | Done | adjustments415;;WAL@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf416@501f8072 | Clear | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData414@4db62b17 | Done | indicativeData414;;WAL@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments415@7ca42f29 | Clear | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf416@501f8072 | Clear | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | agg413@3d1a7edd | Done | agg413;;WAL@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData414@4db62b17 | Clear | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments415@7ca42f29 | Clear | 0
+2026-07-14 00:52:43.398 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf416@501f8072 | Clear | 0
+2026-07-14 00:52:43.399 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - HMDS query: 104;;WAL@SMART Trades;;1;;true;;0;;I has returned for series: WAL@SMART Trades
+2026-07-14 00:52:43.399 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | qm@6b28f7f8 | all EOQ
+2026-07-14 00:52:43.789 INFO  [JTS-CCPDispatcherS18-314] - cdebug: DATA | hmdscore.az@6ad90627 | Removing all series
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | qm@33fd7122 | Sending queries | 1
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg417@403e5fc9 | Incoming | q(105;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | agg417;;TRNO@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg417@403e5fc9 | -4-1/8 Transmitting | q(agg417;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData418@24b6d20 | Incoming | q(agg417;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData418@24b6d20 | -4-1/8 Transmitting | q(indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments419@7cfbf | Incoming | q(indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:43.790 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments419@7cfbf | request | conAdj(72086382@NYSE/1 STK 20240714-20260714) | adjProc[q:adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I p:null ch:0]
+2026-07-14 00:52:43.792 INFO  [JTS-CCPDispatcherS18-314] - contractAdjustments set to: Adjustments [ConidChain: [[ChainElement: [72086382], [-1], [-1], [], []
+]]]
+[ArAdjustment [[CASH_DIVIDENDS Dividend: [20110401], [0.1], [USD], [20110217], [20110405], [20110419], [R],[null], CASH_DIVIDENDS Dividend: [20110701], [0.1], [USD], [20110518], [20110706], [20110720], [R],[null], CASH_DIVIDENDS Dividend: [20111004], [0.1], [USD], [20110811], [20111006], [20111020], [R],[null], CASH_DIVIDENDS Dividend: [20120104], [0.1], [USD], [20111108], [20120106], [20120120], [R],[null], CASH_DIVIDENDS Dividend: [20120403], [0.1], [USD], [20120221], [20120405], [20120419], [R],[null], CASH_DIVIDENDS Dividend: [20120705], [0.12], [USD], [20120504], [20120709], [20120723], [R],[null], CASH_DIVIDENDS Dividend: [20121003], [0.12], [USD], [20120803], [20121005], [20121026], [R],[null], CASH_DIVIDENDS Dividend: [20121227], [0.12], [USD], [20121106], [20121231], [20130114], [R],[null], CASH_DIVIDENDS Dividend: [20130403], [0.12], [USD], [20130219], [20130405], [20130419], [R],[null], CASH_DIVIDENDS Dividend: [20130702], [0.13], [USD], [20130508], [20130705], [20130719], [R],[null], CASH_DIVIDENDS Dividend: [20131003], [0.13], [USD], [20130807], [20131007], [20131021], [R],[null], CASH_DIVIDENDS Dividend: [20131227], [0.13], [USD], [20131106], [20131231], [20140114], [R],[null], CASH_DIVIDENDS Dividend: [20140403], [0.13], [USD], [20140219], [20140407], [20140421], [R],[null], CASH_DIVIDENDS Dividend: [20140702], [0.14], [USD], [20140512], [20140707], [20140721], [R],[null], CASH_DIVIDENDS Dividend: [20141003], [0.14], [USD], [20140811], [20141007], [20141021], [R],[null], CASH_DIVIDENDS Dividend: [20141229], [0.16], [USD], [20141104], [20141231], [20150114], [R],[null], CASH_DIVIDENDS Dividend: [20150402], [0.16], [USD], [20150218], [20150407], [20150421], [R],[null], CASH_DIVIDENDS Dividend: [20150702], [0.16], [USD], [20150506], [20150707], [20150721], [R],[null], CASH_DIVIDENDS Dividend: [20151005], [0.16], [USD], [20150805], [20151007], [20151021], [R],[null], CASH_DIVIDENDS Dividend: [20151229], [0.18], [USD], [20151104], [20151231], [20160114], [R],[null], CASH_DIVIDENDS Dividend: [20160323], [0.18], [USD], [20160210], [20160328], [20160412], [R],[null], CASH_DIVIDENDS Dividend: [20160705], [0.18], [USD], [20160504], [20160707], [20160721], [R],[null], CASH_DIVIDENDS Dividend: [20161005], [0.2], [USD], [20160727], [20161007], [20161021], [R],[null], CASH_DIVIDENDS Dividend: [20161228], [0.2], [USD], [20161102], [20161230], [20170113], [R],[null], CASH_DIVIDENDS Dividend: [20170324], [0.2], [USD], [20170208], [20170328], [20170412], [R],[null], CASH_DIVIDENDS Dividend: [20170705], [0.2], [USD], [20170503], [20170707], [20170721], [R],[null], CASH_DIVIDENDS Dividend: [20171005], [0.22], [USD], [20170802], [20171006], [20171020], [R],[null], CASH_DIVIDENDS Dividend: [20171228], [0.22], [USD], [20171101], [20171229], [20180112], [R],[null], CASH_DIVIDENDS Dividend: [20180327], [0.22], [USD], [20180207], [20180328], [20180412], [R],[null], CASH_DIVIDENDS Dividend: [20180705], [0.22], [USD], [20180502], [20180706], [20180720], [R],[null], CASH_DIVIDENDS Dividend: [20181004], [0.24], [USD], [20180802], [20181005], [20181019], [R],[null], CASH_DIVIDENDS Dividend: [20181217], [0.24], [USD], [20181101], [20181218], [20190111], [R],[null], CASH_DIVIDENDS Dividend: [20190328], [0.24], [USD], [20190206], [20190329], [20190412], [R],[null], CASH_DIVIDENDS Dividend: [20190703], [0.24], [USD], [20190501], [20190705], [20190719], [R],[null], CASH_DIVIDENDS Dividend: [20191003], [0.27], [USD], [20190731], [20191004], [20191018], [R],[null], CASH_DIVIDENDS Dividend: [20191230], [0.27], [USD], [20191030], [20191231], [20200114], [R],[null], CASH_DIVIDENDS Dividend: [20200326], [0.27], [USD], [20200206], [20200327], [20200410], [R],[null], CASH_DIVIDENDS Dividend: [20200629], [0.27], [USD], [20200506], [20200630], [20200714], [R],[null], CASH_DIVIDENDS Dividend: [20201001], [0.29], [USD], [20200805], [20201002], [20201016], [R],[null], CASH_DIVIDENDS Dividend: [20201214], [0.29], [USD], [20201104], [20201215], [20210105], [R],[null], CASH_DIVIDENDS Dividend: [20210325], [0.29], [USD], [20210210], [20210326], [20210409], [R],[null], CASH_DIVIDENDS Dividend: [20210629], [0.29], [USD], [20210505], [20210630], [20210714], [R],[null], CASH_DIVIDENDS Dividend: [20210930], [0.34], [USD], [20210804], [20211001], [20211015], [R],[null], CASH_DIVIDENDS Dividend: [20211214], [0.34], [USD], [20211103], [20211215], [20220105], [R],[null], CASH_DIVIDENDS Dividend: [20220324], [0.34], [USD], [20220209], [20220325], [20220408], [R],[null], CASH_DIVIDENDS Dividend: [20220629], [0.34], [USD], [20220504], [20220630], [20220714], [R],[null], CASH_DIVIDENDS Dividend: [20220929], [0.4], [USD], [20220803], [20220930], [20221014], [R],[null], CASH_DIVIDENDS Dividend: [20221229], [0.4], [USD], [20221102], [20221230], [20230113], [R],[null], CASH_DIVIDENDS Dividend: [20230330], [0.4], [USD], [20230208], [20230331], [20230406], [R],[null], CASH_DIVIDENDS Dividend: [20230629], [0.4], [USD], [20230503], [20230630], [20230714], [R],[null], CASH_DIVIDENDS Dividend: [20230928], [0.45], [USD], [20230802], [20230929], [20231013], [R],[null], CASH_DIVIDENDS Dividend: [20231214], [0.45], [USD], [20231101], [20231215], [20240105], [R],[null], CASH_DIVIDENDS Dividend: [20240327], [0.45], [USD], [20240207], [20240328], [20240405], [R],[null], CASH_DIVIDENDS Dividend: [20240628], [0.45], [USD], [20240508], [20240628], [20240712], [R],[null], CASH_DIVIDENDS Dividend: [20240930], [0.49], [USD], [20240807], [20240930], [20241011], [R],[null], CASH_DIVIDENDS Dividend: [20241213], [0.49], [USD], [20241106], [20241213], [20250107], [R],[null], CASH_DIVIDENDS Dividend: [20250327], [0.49], [USD], [20250205], [20250327], [20250404], [R],[null], CASH_DIVIDENDS Dividend: [20250627], [0.49], [USD], [20250507], [20250627], [20250711], [R],[null], CASH_DIVIDENDS Dividend: [20250929], [0.52], [USD], [20250806], [20250929], [20251010], [R],[null], CASH_DIVIDENDS Dividend: [20251215], [0.52], [USD], [20251105], [20251215], [20260109], [R],[null], CASH_DIVIDENDS Dividend: [20260327], [0.52], [USD], [20260204], [20260327], [20260410], [R],[null], CASH_DIVIDENDS Dividend: [20260626], [0.52], [USD], [20260506], [20260626], [20260710], [R],[null]]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]]
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjProc[q:adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I p:null ch:0] | Start chain
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments419@7cfbf | -4-1/8 Transmitting | q(adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf420@582bdafc | Incoming | q(adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | cf420;;TRNO@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf420@582bdafc | -4-1/8 Transmitting | q(cf420;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf420@582bdafc | Routed | q(cf420;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I | adjustments419@7cfbf
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments419@7cfbf | Routed | q(adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I | indicativeData418@24b6d20
+2026-07-14 00:52:43.793 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData418@24b6d20 | Routed | q(indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | agg417;;TRNO@SMART Trades;;1;;true;;0;;I | agg417@403e5fc9
+2026-07-14 00:52:43.794 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg417@403e5fc9 | Routed | q(agg417;;TRNO@SMART Trades;;1;;true;;0;;I 72086382@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 105;;TRNO@SMART Trades;;1;;true;;0;;I | hmdscore.V@33224431
+2026-07-14 00:52:43.845 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf420@582bdafc | Done | cf420;;TRNO@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments419@7cfbf | Done | adjustments419;;TRNO@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf420@582bdafc | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData418@24b6d20 | Done | indicativeData418;;TRNO@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments419@7cfbf | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf420@582bdafc | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | agg417@403e5fc9 | Done | agg417;;TRNO@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData418@24b6d20 | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments419@7cfbf | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf420@582bdafc | Clear | 0
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - HMDS query: 105;;TRNO@SMART Trades;;1;;true;;0;;I has returned for series: TRNO@SMART Trades
+2026-07-14 00:52:43.849 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | qm@33fd7122 | all EOQ
+2026-07-14 00:52:44.226 INFO  [JTS-EServerSocket-387] - LOG Client 9074 Output exceeded limit (was: 126630), removed first half
+2026-07-14 00:52:44.248 INFO  [JTS-CCPDispatcherS18-314] - cdebug: DATA | hmdscore.az@55169bf3 | Removing all series
+2026-07-14 00:52:44.253 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | qm@5796dfc1 | Sending queries | 1
+2026-07-14 00:52:44.253 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg421@27a11eec | Incoming | q(106;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | agg421;;MTDR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.254 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg421@27a11eec | -4-1/8 Transmitting | q(agg421;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.254 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData422@4495b595 | Incoming | q(agg421;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.254 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData422@4495b595 | -4-1/8 Transmitting | q(indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.254 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments423@1be61046 | Incoming | q(indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.255 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments423@1be61046 | request | conAdj(101694297@NYSE/1 STK 20240714-20260714) | adjProc[q:adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I p:null ch:0]
+2026-07-14 00:52:44.256 INFO  [JTS-CCPDispatcherS18-314] - contractAdjustments set to: Adjustments [ConidChain: [[ChainElement: [101694297], [-1], [-1], [], []
+]]]
+[ArAdjustment [[CASH_DIVIDENDS Dividend: [20210323], [0.025], [USD], [20210222], [20210324], [20210331], [R],[null], CASH_DIVIDENDS Dividend: [20210512], [0.025], [USD], [20210426], [20210513], [20210603], [R],[null], CASH_DIVIDENDS Dividend: [20210811], [0.025], [USD], [20210726], [20210812], [20210903], [R],[null], CASH_DIVIDENDS Dividend: [20211109], [0.05], [USD], [20211025], [20211110], [20211201], [R],[null], CASH_DIVIDENDS Dividend: [20220303], [0.05], [USD], [20220221], [20220304], [20220314], [R],[null], CASH_DIVIDENDS Dividend: [20220517], [0.05], [USD], [20220425], [20220518], [20220603], [R],[null], CASH_DIVIDENDS Dividend: [20220816], [0.1], [USD], [20220725], [20220817], [20220901], [R],[null], CASH_DIVIDENDS Dividend: [20221109], [0.1], [USD], [20221024], [20221110], [20221201], [R],[null], CASH_DIVIDENDS Dividend: [20230224], [0.15], [USD], [20230215], [20230227], [20230309], [R],[null], CASH_DIVIDENDS Dividend: [20230510], [0.15], [USD], [20230418], [20230511], [20230601], [R],[null], CASH_DIVIDENDS Dividend: [20230810], [0.15], [USD], [20230719], [20230811], [20230901], [R],[null], CASH_DIVIDENDS Dividend: [20231109], [0.2], [USD], [20231019], [20231110], [20231201], [R],[null], CASH_DIVIDENDS Dividend: [20240222], [0.2], [USD], [20240213], [20240223], [20240313], [R],[null], CASH_DIVIDENDS Dividend: [20240516], [0.2], [USD], [20240417], [20240517], [20240607], [R],[null], CASH_DIVIDENDS Dividend: [20240815], [0.2], [USD], [20240718], [20240815], [20240905], [R],[null], CASH_DIVIDENDS Dividend: [20241115], [0.25], [USD], [20241016], [20241115], [20241206], [R],[null], CASH_DIVIDENDS Dividend: [20250228], [0.3125], [USD], [20250218], [20250228], [20250314], [R],[null], CASH_DIVIDENDS Dividend: [20250509], [0.3125], [USD], [20250416], [20250509], [20250606], [R],[null], CASH_DIVIDENDS Dividend: [20250815], [0.3125], [USD], [20250715], [20250815], [20250905], [R],[null], CASH_DIVIDENDS Dividend: [20251110], [0.375], [USD], [20251015], [20251110], [20251205], [R],[null], CASH_DIVIDENDS Dividend: [20260227], [0.375], [USD], [20260217], [20260227], [20260310], [R],[null], CASH_DIVIDENDS Dividend: [20260508], [0.375], [USD], [20260422], [20260508], [20260605], [R],[null]]]] [ArAdjustment [[]]] [ArAdjustment [[SPLITS Dividend: [20081031], [3], [], [20111114], [], [], []]]] [ArAdjustment [[]]] [ArAdjustment [[]]]
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjProc[q:adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I p:null ch:0] | Start chain
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments423@1be61046 | -4-1/8 Transmitting | q(adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf424@7a6fbc2c | Incoming | q(adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | cf424;;MTDR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf424@7a6fbc2c | -4-1/8 Transmitting | q(cf424;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf424@7a6fbc2c | Routed | q(cf424;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I | adjustments423@1be61046
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments423@1be61046 | Routed | q(adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I | indicativeData422@4495b595
+2026-07-14 00:52:44.257 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData422@4495b595 | Routed | q(indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | agg421;;MTDR@SMART Trades;;1;;true;;0;;I | agg421@27a11eec
+2026-07-14 00:52:44.258 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg421@27a11eec | Routed | q(agg421;;MTDR@SMART Trades;;1;;true;;0;;I 101694297@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 106;;MTDR@SMART Trades;;1;;true;;0;;I | hmdscore.V@3cc6b5d9
+2026-07-14 00:52:44.306 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf424@7a6fbc2c | Done | cf424;;MTDR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments423@1be61046 | Done | adjustments423;;MTDR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf424@7a6fbc2c | Clear | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData422@4495b595 | Done | indicativeData422;;MTDR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments423@1be61046 | Clear | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf424@7a6fbc2c | Clear | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | agg421@27a11eec | Done | agg421;;MTDR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData422@4495b595 | Clear | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments423@1be61046 | Clear | 0
+2026-07-14 00:52:44.311 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf424@7a6fbc2c | Clear | 0
+2026-07-14 00:52:44.312 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - HMDS query: 106;;MTDR@SMART Trades;;1;;true;;0;;I has returned for series: MTDR@SMART Trades
+2026-07-14 00:52:44.312 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | qm@5796dfc1 | all EOQ
+2026-07-14 00:52:44.705 INFO  [JTS-CCPDispatcherS18-314] - cdebug: DATA | hmdscore.az@20bfb338 | Removing all series
+2026-07-14 00:52:44.705 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | qm@589179d8 | Sending queries | 1
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg425@b8acf7 | Incoming | q(107;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | agg425;;PR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg425@b8acf7 | -4-1/8 Transmitting | q(agg425;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData426@e1e753a | Incoming | q(agg425;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | indicativeData426;;PR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData426@e1e753a | -4-1/8 Transmitting | q(indicativeData426;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments427@362994db | Incoming | q(indicativeData426;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y step:1 day +useRTH +delay) | adjustments427;;PR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments427@362994db | request | conAdj(583257697@NYSE/1 STK 20240714-20260714) | adjProc[q:adjustments427;;PR@SMART Trades;;1;;true;;0;;I p:null ch:0]
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - contractAdjustments set to: Adjustments [ConidChain: [[ChainElement: [583257697], [20220909], [-1], [], []
+, ChainElement: [583257697], [20220902], [20220909], [], [NASDAQ]
+, ChainElement: [251595308], [20161012], [20220901], [CDEV], [NASDAQ]
+, ChainElement: [229484501], [-1], [20161011], [SRAQ], [NASDAQ]
+]]]
+[ArAdjustment [[CASH_DIVIDENDS Dividend: [20221118], [0.05], [USD], [20221108], [20221121], [20221129], [R],[null], CASH_DIVIDENDS Dividend: [20230306], [0.05], [USD], [20230222], [20230307], [20230315], [R],[null], CASH_DIVIDENDS Dividend: [20230515], [0.1], [USD], [20230508], [20230516], [20230524], [R],[null], CASH_DIVIDENDS Dividend: [20230814], [0.1], [USD], [20230802], [20230815], [20230823], [R],[null], CASH_DIVIDENDS Dividend: [20231117], [0.12], [USD], [20231107], [20231120], [20231128], [R],[null], CASH_DIVIDENDS Dividend: [20240312], [0.15], [USD], [20240227], [20240313], [20240321], [R],[null], CASH_DIVIDENDS Dividend: [20240520], [0.2], [USD], [20240507], [20240521], [20240529], [R],[null], CASH_DIVIDENDS Dividend: [20240819], [0.21], [USD], [20240806], [20240819], [20240827], [R],[null], CASH_DIVIDENDS Dividend: [20241114], [0.15], [USD], [20241106], [20241114], [20241122], [R],[null], CASH_DIVIDENDS Dividend: [20250317], [0.15], [USD], [20250225], [20250317], [20250331], [R],[null], CASH_DIVIDENDS Dividend: [20250616], [0.15], [USD], [20250507], [20250616], [20250630], [R],[null], CASH_DIVIDENDS Dividend: [20250916], [0.15], [USD], [20250806], [20250916], [20250930], [R],[null], CASH_DIVIDENDS Dividend: [20251217], [0.15], [USD], [20251105], [20251217], [20251231], [R],[null], CASH_DIVIDENDS Dividend: [20260317], [0.16], [USD], [20260225], [20260317], [20260331], [R],[null], CASH_DIVIDENDS Dividend: [20260616], [0.16], [USD], [20260506], [20260616], [20260630], [R],[null]]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]] [ArAdjustment [[]]]
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjProc[q:adjustments427;;PR@SMART Trades;;1;;true;;0;;I p:null ch:0] | Start chain
+2026-07-14 00:52:44.707 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments427@362994db | -4-1/8 Transmitting | q(adjustments427;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.708 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf428@6525747f | Incoming | q(adjustments427;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | cf428;;PR@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:44.708 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf428@6525747f | -4-1/8 Transmitting | q(cf428;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:44.708 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf428@6525747f | Routed | q(cf428;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | adjustments427;;PR@SMART Trades;;1;;true;;0;;I | adjustments427@362994db
+2026-07-14 00:52:44.709 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments427@362994db | Routed | q(adjustments427;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | indicativeData426;;PR@SMART Trades;;1;;true;;0;;I | indicativeData426@e1e753a
+2026-07-14 00:52:44.709 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData426@e1e753a | Routed | q(indicativeData426;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | agg425;;PR@SMART Trades;;1;;true;;0;;I | agg425@b8acf7
+2026-07-14 00:52:44.709 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg425@b8acf7 | Routed | q(agg425;;PR@SMART Trades;;1;;true;;0;;I 583257697@BEST STK src:Trades e:20260714-04:52:43 len:2 y cut:20220909 step:1 day +useRTH +delay) | 107;;PR@SMART Trades;;1;;true;;0;;I | hmdscore.V@5df5a5b0
+2026-07-14 00:52:44.755 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf428@6525747f | Done | cf428;;PR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments427@362994db | Done | adjustments427;;PR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf428@6525747f | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData426@e1e753a | Done | indicativeData426;;PR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments427@362994db | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf428@6525747f | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | agg425@b8acf7 | Done | agg425;;PR@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData426@e1e753a | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments427@362994db | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf428@6525747f | Clear | 0
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - HMDS query: 107;;PR@SMART Trades;;1;;true;;0;;I has returned for series: PR@SMART Trades
+2026-07-14 00:52:44.757 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | qm@589179d8 | all EOQ
+2026-07-14 00:52:45.132 INFO  [JTS-EServerSocket-387] - LOG Client 9074 Output exceeded limit (was: 132895), removed first half
+2026-07-14 00:52:45.145 INFO  [JTS-CCPDispatcherS18-314] - cdebug: DATA | hmdscore.az@721fd57d | Removing all series
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | qm@14f8bf7 | Sending queries | 1
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg429@201433eb | Incoming | q(108;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y step:1 day +useRTH +delay) | agg429;;NOG@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg429@201433eb | -4-1/8 Transmitting | q(agg429;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData430@205d8224 | Incoming | q(agg429;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y step:1 day +useRTH +delay) | indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData430@205d8224 | -4-1/8 Transmitting | q(indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments431@e781994 | Incoming | q(indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y step:1 day +useRTH +delay) | adjustments431;;NOG@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments431@e781994 | request | conAdj(443378898@NYSE/1 STK 20240714-20260714) | adjProc[q:adjustments431;;NOG@SMART Trades;;1;;true;;0;;I p:null ch:0]
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - contractAdjustments set to: Adjustments [ConidChain: [[ChainElement: [443378898], [20200921], [-1], [], []
+, ChainElement: [43601890], [20080325], [20200920], [], []
+, ChainElement: [43601890], [20070403], [20080325], [], [OTCBB]
+, ChainElement: [37601460], [-1], [20070402], [], [OTCBB]
+]]]
+[ArAdjustment [[CASH_DIVIDENDS Dividend: [20210629], [0.03], [USD], [20210507], [20210630], [20210730], [R],[null], CASH_DIVIDENDS Dividend: [20210929], [0.045], [USD], [20210803], [20210930], [20211029], [R],[null], CASH_DIVIDENDS Dividend: [20211229], [0.08], [USD], [20211007], [20211230], [20220131], [R],[null], CASH_DIVIDENDS Dividend: [20220329], [0.14], [USD], [20220201], [20220330], [20220429], [R],[null], CASH_DIVIDENDS Dividend: [20220628], [0.19], [USD], [20220503], [20220629], [20220729], [R],[null], CASH_DIVIDENDS Dividend: [20220928], [0.25], [USD], [20220801], [20220929], [20221031], [R],[null], CASH_DIVIDENDS Dividend: [20221228], [0.3], [USD], [20221103], [20221229], [20230131], [R],[null], CASH_DIVIDENDS Dividend: [20230329], [0.34], [USD], [20230206], [20230330], [20230428], [R],[null], CASH_DIVIDENDS Dividend: [20230628], [0.37], [USD], [20230501], [20230629], [20230731], [R],[null], CASH_DIVIDENDS Dividend: [20230927], [0.38], [USD], [20230801], [20230928], [20231031], [R],[null], CASH_DIVIDENDS Dividend: [20231227], [0.4], [USD], [20231030], [20231228], [20240131], [R],[null], CASH_DIVIDENDS Dividend: [20240327], [0.4], [USD], [20240206], [20240328], [20240430], [R],[null], CASH_DIVIDENDS Dividend: [20240627], [0.4], [USD], [20240502], [20240627], [20240731], [R],[null], CASH_DIVIDENDS Dividend: [20240927], [0.42], [USD], [20240806], [20240927], [20241031], [R],[null], CASH_DIVIDENDS Dividend: [20241230], [0.42], [USD], [20241126], [20241230], [20250131], [R],[null], CASH_DIVIDENDS Dividend: [20250328], [0.45], [USD], [20250128], [20250328], [20250430], [R],[null], CASH_DIVIDENDS Dividend: [20250627], [0.45], [USD], [20250430], [20250627], [20250731], [R],[null], CASH_DIVIDENDS Dividend: [20250929], [0.45], [USD], [20250801], [20250929], [20251031], [R],[null], CASH_DIVIDENDS Dividend: [20251230], [0.45], [USD], [20251105], [20251230], [20260130], [R],[null], CASH_DIVIDENDS Dividend: [20260330], [0.45], [USD], [20260224], [20260330], [20260430], [R],[null], CASH_DIVIDENDS Dividend: [20260629], [0.45], [USD], [20260513], [20260629], [20260731], [R],[null]]]] [ArAdjustment [[]]] [ArAdjustment [[SPLITS Dividend: [20200921], [0.1], [], [20200902], [], [], []]]] [ArAdjustment [[]]] [ArAdjustment [[]]]
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjProc[q:adjustments431;;NOG@SMART Trades;;1;;true;;0;;I p:null ch:0] | Start chain
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments431@e781994 | -4-1/8 Transmitting | q(adjustments431;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf432@73152b9f | Incoming | q(adjustments431;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | cf432;;NOG@SMART Trades;;1;;true;;0;;I
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf432@73152b9f | -4-1/8 Transmitting | q(cf432;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | 0
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | cf432@73152b9f | Routed | q(cf432;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | adjustments431;;NOG@SMART Trades;;1;;true;;0;;I | adjustments431@e781994
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | adjustments431@e781994 | Routed | q(adjustments431;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I | indicativeData430@205d8224
+2026-07-14 00:52:45.146 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | indicativeData430@205d8224 | Routed | q(indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | agg429;;NOG@SMART Trades;;1;;true;;0;;I | agg429@201433eb
+2026-07-14 00:52:45.147 INFO  [JTS-CCPDispatcherS18-314] - cdebug: QUERY | agg429@201433eb | Routed | q(agg429;;NOG@SMART Trades;;1;;true;;0;;I 443378898@BEST STK src:Trades e:20260714-04:52:44 len:2 y cut:20200921 step:1 day +useRTH +delay) | 108;;NOG@SMART Trades;;1;;true;;0;;I | hmdscore.V@3e1f35b8
+2026-07-14 00:52:45.201 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf432@73152b9f | Done | cf432;;NOG@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments431@e781994 | Done | adjustments431;;NOG@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf432@73152b9f | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData430@205d8224 | Done | indicativeData430;;NOG@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments431@e781994 | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf432@73152b9f | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | agg429@201433eb | Done | agg429;;NOG@SMART Trades;;1;;true;;0;;I | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | indicativeData430@205d8224 | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | adjustments431@e781994 | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | cf432@73152b9f | Clear | 0
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - HMDS query: 108;;NOG@SMART Trades;;1;;true;;0;;I has returned for series: NOG@SMART Trades
+2026-07-14 00:52:45.205 INFO  [JTS-ushmdsDispatcherS21-400S21-401] - cdebug: QUERY | qm@14f8bf7 | all EOQ
+2026-07-14 00:52:45.600 INFO  [JTS-EServerSocket-387] - LOG Client 9074 Output exceeded limit (was: 100047), removed first half
+2026-07-14 00:52:45.617 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=268 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.182 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=274 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.183 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=270 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.183 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=269 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.183 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=273 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.183 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=272 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.183 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=271 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.637 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=278 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.638 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=286 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.638 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=283 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.639 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=279 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.639 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=287 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.639 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=275 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.639 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=285 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.640 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=288 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.640 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=277 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.646 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=280 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.646 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=284 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.646 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=276 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.646 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=281 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:46.646 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=282 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.160 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=291 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.162 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=294 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.163 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=297 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.164 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=296 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.164 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=293 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.166 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=295 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.167 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=292 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.168 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=289 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.171 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=298 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:52:47.171 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=290 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:53:05.146 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -145 diff 603
+2026-07-14 00:53:05.146 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:53:05.000 (GMT) [1784004785000], local time: 2026-07-14 04:53:05.146 (GMT), local time: 2026-07-14 00:53:05.146 (EDT), difference in seconds: -0.146, handling delta:1 [Msg1]
+2026-07-14 00:53:09.171 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:53:09.171 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:53:21.982 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:53:21.982 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:53:21.998 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:53:21.998 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:53:22.487 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:53:22.487 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:53:22.488 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:53:22.488 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:53:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:53:22.491 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:53:22.491 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:53:22.492 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:53:22.493 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:53:22.495 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:53:22.495 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:53], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:53:22.495 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:53:24.745 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:53:24.745 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 77
+2026-07-14 00:53:24.747 INFO  [JTS-OrphanEcsCleaner-519] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 77 orphan ecs.
+2026-07-14 00:53:40.757 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:53:40.757 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:53:45.169 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -169 diff -24
+2026-07-14 00:53:45.170 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:53:45.000 (GMT) [1784004825000], local time: 2026-07-14 04:53:45.169 (GMT), local time: 2026-07-14 00:53:45.169 (EDT), difference in seconds: -0.169, handling delta:0 [Msg1]
+2026-07-14 00:54:12.192 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:54:12.192 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:54:12.238 INFO  [JTS-EServerSocket-377] - [8971:178:178:1:0:0:0:ERR] Socket connection for client{8971} has closed. Reason: Connection terminated
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - ArEServer: Removing 1367815515 with id 8971
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - eServersChanged: 5
+2026-07-14 00:54:12.239 INFO  [JTS-SocketListener-56] - State: HEADER, IsAPI: UNKNOWN
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocketNotifier-378] - Terminating async queue thread
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - Cleaning up [serverId: 8971]...
+2026-07-14 00:54:12.239 INFO  [JTS-SocketListener-56] - State: STOP, IsAPI: YES
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - Cleaning up [serverId: 8971]...
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - Cleaning up [serverId: 8971]...
+2026-07-14 00:54:12.239 INFO  [JTS-EServerSocket-377] - [ApiAccountAdditionMgr] Cleaning up [serverId=8971]...
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - ============ EServerSocket messages stats ============
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - Number of socket messages pushed to updates queue: 4
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - Number of socket messages sent directly: 42626
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - =======================================================
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - There are no API orders being processed.
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - SecDefRequestTimeOut: There are no timed out SecDef requests.
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - UnhandledOrderPresetRequest: There are no unprocessed order preset requests.
+2026-07-14 00:54:12.240 INFO  [JTS-SocketListener-56] - ArEServer: Adding 881702458 with id -
+2026-07-14 00:54:12.240 INFO  [JTS-EWriter16-379] - [8971:178:178:1:0:0:0:SYS] Writer thread terminated for socket client{8971}.
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-377] - [8971:178:178:1:0:0:0:SYS] Ending conversation with client{8971} at 127.0.0.1
+2026-07-14 00:54:12.240 INFO  [JTS-SocketListener-56] - eServersChanged: 6
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-521] - [-:178:178:1:0:0:0:SYS] Starting new conversation with client on 127.0.0.1
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-521] - [-:178:178:1:0:0:0:SYS] Server version is 178
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-521] - [-:178:178:1:0:0:0:SYS] Client version is 178
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocket-521] - [-:178:178:1:0:0:0:SYS] is 3rdParty true
+2026-07-14 00:54:12.240 INFO  [JTS-EServerSocketNotifier-522] - Starting async queue thread
+2026-07-14 00:54:12.241 INFO  [JTS-EServerSocket-521] - Start API message, ClientID=5871
+2026-07-14 00:54:12.242 INFO  [JTS-EMsgPacer-525] - sendMissingSecDefRequests: Num missing = 0
+2026-07-14 00:54:12.242 INFO  [JTS-EMsgPacer-525] - Positions are received for accounts: {DUQ248904=0}
+2026-07-14 00:54:12.342 INFO  [JTS-EMsgPacer-525] - Process immidiately open orders request: ReqOpenOrders(5) eServer: EServerSocket::[EServer::[m_serverId=5871m_clientVersion=178m_subscribedToNews=POPUPm_accountDataRequestCode=m_reader=JTS-EServerSocket-521m_logger=ELogger::[m_logLevel=2]m_logRec=ELogRecord::[m_logLevel=5m_message=m_requestMsgType=0m_responseMsgType=0m_bReset=truem_nestedException=null]]m_socket=4002m_dis=Setm_dos=Setm_data=Setm_writer=EWriter::[Thread[JTS-EWriter18-523,6,main]s_threadNo=19m_data=Setm_outputStream=Set]
+2026-07-14 00:54:12.443 INFO  [JTS-EMsgPacer-525] - Sending completed orders request for serverId=5871 ...
+2026-07-14 00:54:12.443 INFO  [JTS-ActivityBus-34] - Received 0 completed order(s) for serverId=5871
+2026-07-14 00:54:12.542 INFO  [JTS-EMsgPacer-525] - Starting compressor
+2026-07-14 00:54:12.542 INFO  [JTS-EMsgPacer-525] - Shutting down compressor. FlatLen:0
+2026-07-14 00:54:12.542 INFO  [JTS-EMsgPacer-525] - CM setting requested API account spec to DUQ248904.(API)
+2026-07-14 00:54:12.542 INFO  [JTS-EMsgPacer-525] - CM Sending current account image DUQ248904 to API
+2026-07-14 00:54:12.648 INFO  [JTS-AsyncNonLocked-32] - Sending 0 execution reports to EServer 5871
+2026-07-14 00:54:12.759 INFO  [JTS-EMsgPacer-528] - Sending for ticker=4 market data info: bboExchangeAndSecType=null, snapshot perms=IRRELEVANT.
+2026-07-14 00:54:22.063 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:54:22.063 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:54:22.087 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:54:22.087 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:54:24.752 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:54:24.754 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 77
+2026-07-14 00:54:24.754 INFO  [JTS-OrphanEcsCleaner-529] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 77 orphan ecs.
+2026-07-14 00:54:32.758 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -758 diff -589
+2026-07-14 00:54:32.759 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:54:32.000 (GMT) [1784004872000], local time: 2026-07-14 04:54:32.758 (GMT), local time: 2026-07-14 00:54:32.758 (EDT), difference in seconds: -0.758, handling delta:0 [Msg1]
+2026-07-14 00:54:43.658 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:54:43.658 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:55:12.783 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -783 diff -25
+2026-07-14 00:55:12.785 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:55:12.000 (GMT) [1784004912000], local time: 2026-07-14 04:55:12.783 (GMT), local time: 2026-07-14 00:55:12.783 (EDT), difference in seconds: -0.783, handling delta:0 [Msg1]
+2026-07-14 00:55:15.115 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:55:15.115 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:55:22.151 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:55:22.152 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:55:22.167 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:55:22.167 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:55:24.764 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:55:24.765 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 77
+2026-07-14 00:55:24.766 INFO  [JTS-OrphanEcsCleaner-530] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 77 orphan ecs.
+2026-07-14 00:55:46.664 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:55:46.664 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:55:52.811 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -811 diff -28
+2026-07-14 00:55:52.811 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:55:52.000 (GMT) [1784004952000], local time: 2026-07-14 04:55:52.811 (GMT), local time: 2026-07-14 00:55:52.811 (EDT), difference in seconds: -0.811, handling delta:0 [Msg1]
+2026-07-14 00:56:18.122 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:56:18.122 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:56:22.217 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:56:22.217 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:56:22.218 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:56:22.218 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:56:22.486 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:56:22.486 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:56:22.486 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:56:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:56:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:56:22.526 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:56:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:56:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:56:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:56:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:56:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:56], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:56:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:56:24.769 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:56:24.769 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 77
+2026-07-14 00:56:24.770 INFO  [JTS-OrphanEcsCleaner-531] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 77 orphan ecs.
+2026-07-14 00:56:32.835 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -835 diff -24
+2026-07-14 00:56:32.835 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:56:32.000 (GMT) [1784004992000], local time: 2026-07-14 04:56:32.835 (GMT), local time: 2026-07-14 00:56:32.835 (EDT), difference in seconds: -0.835, handling delta:0 [Msg1]
+2026-07-14 00:56:49.538 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:56:49.539 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:57:12.858 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -857 diff -22
+2026-07-14 00:57:12.858 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:57:12.000 (GMT) [1784005032000], local time: 2026-07-14 04:57:12.858 (GMT), local time: 2026-07-14 00:57:12.858 (EDT), difference in seconds: -0.858, handling delta:1 [Msg1]
+2026-07-14 00:57:20.992 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:57:20.993 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:57:22.265 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:57:22.265 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:57:22.267 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:57:22.267 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:57:24.783 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:57:24.784 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 77
+2026-07-14 00:57:24.803 INFO  [JTS-OrphanEcsCleaner-532] - 58 orphan ecs removed in 15 msec
+2026-07-14 00:57:24.803 INFO  [JTS-OrphanEcsCleaner-532] - Stop orphan ecs cleaning (force=false). Cleaned 58 of 77 orphan ecs.
+2026-07-14 00:57:30.385 INFO  [JTS-DeadlockMonitor-2] - Memory:total=4,194,304KB free=4,079,003KB HeapUsage: Max=4,194,304KB used=114,856KB committed=231,424KB NonHeapUsage: Max=0KB used=207,093KB committed=210,816KB
+2026-07-14 00:57:31.397 INFO  [JTS-DeadlockMonitor-2] - CPU:cur=0.15% avg=0.05% 30 min avg=0.05% 10 min avg=0.08% 5 min avg=0.05% 1 min avg=0.04%
+GC:called=40 times CPU used=0.00%
+Finalizer:cur=0.00% avg=0.00% 30 min avg=0.00% 10 min avg=0.00% 5 min avg=0.00% 1 min avg=0.00%
+Threads Count:curr live=101 curr daemon=45
+2026-07-14 00:57:52.490 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:57:52.490 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:57:52.884 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 116 diff 973
+2026-07-14 00:57:52.884 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:57:53.000 (GMT) [1784005073000], local time: 2026-07-14 04:57:52.884 (GMT), local time: 2026-07-14 00:57:52.884 (EDT), difference in seconds: 0.116, handling delta:0 [Msg1]
+2026-07-14 00:57:58.793 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=299 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:58.888 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=300 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:58.988 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=301 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.090 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=302 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.188 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=303 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.288 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=304 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.388 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=305 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.488 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=306 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.589 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=307 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.687 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=308 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.781 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=318 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.791 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=316 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.807 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=309 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.841 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=319 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.877 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=313 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.877 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=310 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.878 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=311 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.878 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=314 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.878 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=315 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.878 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=312 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.886 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=317 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.899 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=322 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.899 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=323 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.960 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=325 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.960 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=324 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.961 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=321 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.961 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=320 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:57:59.977 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=326 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:58:00.054 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=327 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:58:00.055 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=328 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:58:00.137 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=329 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 00:58:22.333 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:58:22.333 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:58:22.350 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:58:22.350 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:58:23.896 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:58:23.896 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:58:24.791 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:58:24.796 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 41
+2026-07-14 00:58:24.803 INFO  [JTS-OrphanEcsCleaner-535] - 19 orphan ecs removed in 5 msec
+2026-07-14 00:58:24.803 INFO  [JTS-OrphanEcsCleaner-535] - Stop orphan ecs cleaning (force=false). Cleaned 19 of 41 orphan ecs.
+2026-07-14 00:58:40.091 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -90 diff -206
+2026-07-14 00:58:40.091 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:58:40.000 (GMT) [1784005120000], local time: 2026-07-14 04:58:40.091 (GMT), local time: 2026-07-14 00:58:40.091 (EDT), difference in seconds: -0.091, handling delta:1 [Msg1]
+2026-07-14 00:58:55.197 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:58:55.197 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:59:20.113 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -113 diff -23
+2026-07-14 00:59:20.113 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 04:59:20.000 (GMT) [1784005160000], local time: 2026-07-14 04:59:20.113 (GMT), local time: 2026-07-14 00:59:20.113 (EDT), difference in seconds: -0.113, handling delta:0 [Msg1]
+2026-07-14 00:59:22.395 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:59:22.395 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:59:22.396 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:59:22.396 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:59:22.484 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:59:22.485 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 00:59:22.485 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:59:22.525 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:59:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 00:59:22.526 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:59:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:59:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 00:59:22.526 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:59:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:59:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [00:59], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 00:59:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 00:59:24.797 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 00:59:24.797 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 00:59:24.798 INFO  [JTS-OrphanEcsCleaner-536] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 00:59:26.603 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:59:26.603 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 00:59:58.082 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 00:59:58.082 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:00:00.136 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -135 diff -22
+2026-07-14 01:00:00.136 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:00:00.000 (GMT) [1784005200000], local time: 2026-07-14 05:00:00.136 (GMT), local time: 2026-07-14 01:00:00.136 (EDT), difference in seconds: -0.136, handling delta:1 [Msg1]
+2026-07-14 01:00:06.665 INFO  [JTS-EServerSocket-521] - [5871:178:178:1:0:0:0:ERR] Socket connection for client{5871} has closed. Reason: Connection terminated
+2026-07-14 01:00:06.665 INFO  [JTS-EServerSocket-521] - ArEServer: Removing 881702458 with id 5871
+2026-07-14 01:00:06.665 INFO  [JTS-EServerSocket-521] - eServersChanged: 5
+2026-07-14 01:00:06.665 INFO  [JTS-EServerSocketNotifier-522] - Terminating async queue thread
+2026-07-14 01:00:06.665 INFO  [JTS-EServerSocket-521] - Cleaning up [serverId: 5871]...
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - Cleaning up [serverId: 5871]...
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - Cleaning up [serverId: 5871]...
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - [ApiAccountAdditionMgr] Cleaning up [serverId=5871]...
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - ============ EServerSocket messages stats ============
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - Number of socket messages pushed to updates queue: 4
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - Number of socket messages sent directly: 45666
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - =======================================================
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - There are no API orders being processed.
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - SecDefRequestTimeOut: There are no timed out SecDef requests.
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - UnhandledOrderPresetRequest: There are no unprocessed order preset requests.
+2026-07-14 01:00:06.666 INFO  [JTS-EServerSocket-521] - [5871:178:178:1:0:0:0:SYS] Ending conversation with client{5871} at 127.0.0.1
+2026-07-14 01:00:06.666 INFO  [JTS-EWriter18-523] - [5871:178:178:1:0:0:0:SYS] Writer thread terminated for socket client{5871}.
+2026-07-14 01:00:06.666 INFO  [JTS-SocketListener-56] - State: HEADER, IsAPI: UNKNOWN
+2026-07-14 01:00:06.666 INFO  [JTS-SocketListener-56] - State: STOP, IsAPI: YES
+2026-07-14 01:00:06.667 INFO  [JTS-SocketListener-56] - ArEServer: Adding 1210246159 with id -
+2026-07-14 01:00:06.667 INFO  [JTS-SocketListener-56] - eServersChanged: 6
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocket-538] - [-:178:178:1:0:0:0:SYS] Starting new conversation with client on 127.0.0.1
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocket-538] - [-:178:178:1:0:0:0:SYS] Server version is 178
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocket-538] - [-:178:178:1:0:0:0:SYS] Client version is 178
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocket-538] - [-:178:178:1:0:0:0:SYS] is 3rdParty true
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocketNotifier-539] - Starting async queue thread
+2026-07-14 01:00:06.667 INFO  [JTS-EServerSocket-538] - Start API message, ClientID=4800
+2026-07-14 01:00:06.669 INFO  [JTS-EMsgPacer-542] - sendMissingSecDefRequests: Num missing = 0
+2026-07-14 01:00:06.669 INFO  [JTS-EMsgPacer-542] - Positions are received for accounts: {DUQ248904=0}
+2026-07-14 01:00:06.669 INFO  [JTS-EMsgPacer-543] - Process immidiately open orders request: ReqOpenOrders(5) eServer: EServerSocket::[EServer::[m_serverId=4800m_clientVersion=178m_subscribedToNews=POPUPm_accountDataRequestCode=m_reader=JTS-EServerSocket-538m_logger=ELogger::[m_logLevel=2]m_logRec=ELogRecord::[m_logLevel=5m_message=m_requestMsgType=0m_responseMsgType=0m_bReset=truem_nestedException=null]]m_socket=4002m_dis=Setm_dos=Setm_data=Setm_writer=EWriter::[Thread[JTS-EWriter19-540,6,main]s_threadNo=20m_data=Setm_outputStream=Set]
+2026-07-14 01:00:06.669 INFO  [JTS-EMsgPacer-543] - Sending completed orders request for serverId=4800 ...
+2026-07-14 01:00:06.669 INFO  [JTS-ActivityBus-34] - Received 0 completed order(s) for serverId=4800
+2026-07-14 01:00:06.769 INFO  [JTS-EMsgPacer-543] - Starting compressor
+2026-07-14 01:00:06.769 INFO  [JTS-EMsgPacer-543] - Shutting down compressor. FlatLen:0
+2026-07-14 01:00:06.769 INFO  [JTS-EMsgPacer-543] - CM setting requested API account spec to DUQ248904.(API)
+2026-07-14 01:00:06.769 INFO  [JTS-EMsgPacer-543] - CM Sending current account image DUQ248904 to API
+2026-07-14 01:00:06.873 INFO  [JTS-AsyncNonLocked-32] - Sending 0 execution reports to EServer 4800
+2026-07-14 01:00:06.886 INFO  [JTS-EMsgPacer-547] - Sending for ticker=4 market data info: bboExchangeAndSecType=null, snapshot perms=IRRELEVANT.
+2026-07-14 01:00:22.443 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:00:22.443 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:00:22.444 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:00:22.444 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:00:24.807 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:00:24.807 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:00:24.808 INFO  [JTS-OrphanEcsCleaner-548] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:00:29.554 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:00:29.554 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:00:46.894 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 106 diff 241
+2026-07-14 01:00:46.894 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:00:47.000 (GMT) [1784005247000], local time: 2026-07-14 05:00:46.894 (GMT), local time: 2026-07-14 01:00:46.894 (EDT), difference in seconds: 0.106, handling delta:0 [Msg1]
+2026-07-14 01:01:00.985 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:01:00.985 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:01:22.490 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:01:22.490 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:01:22.506 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:01:22.506 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:01:24.808 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:01:24.808 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:01:24.808 INFO  [JTS-OrphanEcsCleaner-549] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:01:26.916 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 84 diff -22
+2026-07-14 01:01:26.916 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:01:27.000 (GMT) [1784005287000], local time: 2026-07-14 05:01:26.916 (GMT), local time: 2026-07-14 01:01:26.916 (EDT), difference in seconds: 0.084, handling delta:0 [Msg1]
+2026-07-14 01:01:32.448 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:01:32.448 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:02:03.891 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:02:03.891 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:02:06.936 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 64 diff -20
+2026-07-14 01:02:06.936 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:02:07.000 (GMT) [1784005327000], local time: 2026-07-14 05:02:06.936 (GMT), local time: 2026-07-14 01:02:06.936 (EDT), difference in seconds: 0.064, handling delta:0 [Msg1]
+2026-07-14 01:02:22.489 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:02:22.489 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:02:22.489 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:02:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:02:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:02:22.490 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:02:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:02:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:02:22.491 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:02:22.491 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:02:22.491 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:02], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:02:22.491 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:02:22.564 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:02:22.564 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:02:22.580 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:02:22.580 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:02:24.808 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:02:24.808 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:02:24.808 INFO  [JTS-OrphanEcsCleaner-550] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:02:30.616 INFO  [JTS-DeadlockMonitor-2] - Memory:total=4,194,304KB free=3,977,751KB HeapUsage: Max=4,194,304KB used=212,456KB committed=278,528KB NonHeapUsage: Max=0KB used=208,743KB committed=215,104KB
+2026-07-14 01:02:31.617 INFO  [JTS-DeadlockMonitor-2] - CPU:cur=0.08% avg=0.06% 30 min avg=0.06% 10 min avg=0.08% 5 min avg=0.10% 1 min avg=0.16%
+GC:called=50 times CPU used=0.00%
+Finalizer:cur=0.00% avg=0.00% 30 min avg=0.00% 10 min avg=0.00% 5 min avg=0.00% 1 min avg=0.00%
+Threads Count:curr live=101 curr daemon=45
+2026-07-14 01:02:35.267 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:02:35.267 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:02:46.927 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 73 diff 9
+2026-07-14 01:02:46.927 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:02:47.000 (GMT) [1784005367000], local time: 2026-07-14 05:02:46.927 (GMT), local time: 2026-07-14 01:02:46.927 (EDT), difference in seconds: 0.073, handling delta:0 [MsgU]
+2026-07-14 01:03:06.658 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:03:06.658 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:03:11.984 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=330 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.085 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=331 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.185 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=332 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.284 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=333 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.385 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=334 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.483 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=335 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.584 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=336 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.684 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=337 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.785 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=338 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.885 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=339 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:12.984 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=340 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.001 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=344 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.009 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=341 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.010 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=342 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.010 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=345 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.010 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=348 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.010 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=346 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.010 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=343 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.047 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=347 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.085 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=349 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.095 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=350 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.103 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=352 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.103 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=351 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.112 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=353 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=354 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.162 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=356 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.162 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=355 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.186 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=359 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.205 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=357 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.255 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=358 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.334 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=360 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:03:13.335 INFO  [AWT-EventQueue-0] - LOG Log Output exceeded limit (was: 500151), removed first half
+2026-07-14 01:03:22.645 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:03:22.645 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:03:22.646 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:03:22.646 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:03:24.809 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:03:24.809 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:03:24.810 INFO  [JTS-OrphanEcsCleaner-553] - 22 orphan ecs removed in 1 msec
+2026-07-14 01:03:24.810 INFO  [JTS-OrphanEcsCleaner-553] - Stop orphan ecs cleaning (force=false). Cleaned 22 of 22 orphan ecs.
+2026-07-14 01:03:33.193 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -192 diff -265
+2026-07-14 01:03:33.193 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:03:33.000 (GMT) [1784005413000], local time: 2026-07-14 05:03:33.193 (GMT), local time: 2026-07-14 01:03:33.193 (EDT), difference in seconds: -0.193, handling delta:1 [Msg1]
+2026-07-14 01:03:38.029 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:03:38.029 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:04:09.435 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:04:09.436 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:04:13.215 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -215 diff -23
+2026-07-14 01:04:13.215 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:04:13.000 (GMT) [1784005453000], local time: 2026-07-14 05:04:13.215 (GMT), local time: 2026-07-14 01:04:13.215 (EDT), difference in seconds: -0.215, handling delta:0 [Msg1]
+2026-07-14 01:04:22.710 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:04:22.710 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:04:22.725 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:04:22.725 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:04:24.809 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:04:24.809 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:04:24.809 INFO  [JTS-OrphanEcsCleaner-554] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:04:40.922 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:04:40.922 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:04:53.237 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -237 diff -22
+2026-07-14 01:04:53.237 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:04:53.000 (GMT) [1784005493000], local time: 2026-07-14 05:04:53.237 (GMT), local time: 2026-07-14 01:04:53.237 (EDT), difference in seconds: -0.237, handling delta:0 [Msg1]
+2026-07-14 01:05:12.218 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:05:12.218 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:05:13.062 INFO  [JTS-EServerSocket-538] - [4800:178:178:1:0:0:0:ERR] Socket connection for client{4800} has closed. Reason: Connection terminated
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - ArEServer: Removing 1210246159 with id 4800
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - eServersChanged: 5
+2026-07-14 01:05:13.063 INFO  [JTS-SocketListener-56] - State: HEADER, IsAPI: UNKNOWN
+2026-07-14 01:05:13.063 INFO  [JTS-SocketListener-56] - State: STOP, IsAPI: YES
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocketNotifier-539] - Terminating async queue thread
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - Cleaning up [serverId: 4800]...
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - Cleaning up [serverId: 4800]...
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - Cleaning up [serverId: 4800]...
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - [ApiAccountAdditionMgr] Cleaning up [serverId=4800]...
+2026-07-14 01:05:13.063 INFO  [JTS-SocketListener-56] - ArEServer: Adding 552025533 with id -
+2026-07-14 01:05:13.063 INFO  [JTS-SocketListener-56] - eServersChanged: 6
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - ============ EServerSocket messages stats ============
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - Number of socket messages pushed to updates queue: 4
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - Number of socket messages sent directly: 49214
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - =======================================================
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - There are no API orders being processed.
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - SecDefRequestTimeOut: There are no timed out SecDef requests.
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - UnhandledOrderPresetRequest: There are no unprocessed order preset requests.
+2026-07-14 01:05:13.063 INFO  [JTS-EWriter19-540] - [4800:178:178:1:0:0:0:SYS] Writer thread terminated for socket client{4800}.
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-538] - [4800:178:178:1:0:0:0:SYS] Ending conversation with client{4800} at 127.0.0.1
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-556] - [-:178:178:1:0:0:0:SYS] Starting new conversation with client on 127.0.0.1
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-556] - [-:178:178:1:0:0:0:SYS] Server version is 178
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-556] - [-:178:178:1:0:0:0:SYS] Client version is 178
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocket-556] - [-:178:178:1:0:0:0:SYS] is 3rdParty true
+2026-07-14 01:05:13.063 INFO  [JTS-EServerSocketNotifier-557] - Starting async queue thread
+2026-07-14 01:05:13.064 INFO  [JTS-EServerSocket-556] - Start API message, ClientID=8471
+2026-07-14 01:05:13.065 INFO  [JTS-EMsgPacer-560] - sendMissingSecDefRequests: Num missing = 0
+2026-07-14 01:05:13.065 INFO  [JTS-EMsgPacer-560] - Positions are received for accounts: {DUQ248904=0}
+2026-07-14 01:05:13.165 INFO  [JTS-EMsgPacer-560] - Process immidiately open orders request: ReqOpenOrders(5) eServer: EServerSocket::[EServer::[m_serverId=8471m_clientVersion=178m_subscribedToNews=POPUPm_accountDataRequestCode=m_reader=JTS-EServerSocket-556m_logger=ELogger::[m_logLevel=2]m_logRec=ELogRecord::[m_logLevel=5m_message=m_requestMsgType=0m_responseMsgType=0m_bReset=truem_nestedException=null]]m_socket=4002m_dis=Setm_dos=Setm_data=Setm_writer=EWriter::[Thread[JTS-EWriter20-558,6,main]s_threadNo=21m_data=Setm_outputStream=Set]
+2026-07-14 01:05:13.265 INFO  [JTS-EMsgPacer-560] - Sending completed orders request for serverId=8471 ...
+2026-07-14 01:05:13.265 INFO  [JTS-ActivityBus-34] - Received 0 completed order(s) for serverId=8471
+2026-07-14 01:05:13.365 INFO  [JTS-EMsgPacer-560] - Starting compressor
+2026-07-14 01:05:13.365 INFO  [JTS-EMsgPacer-560] - Shutting down compressor. FlatLen:0
+2026-07-14 01:05:13.365 INFO  [JTS-EMsgPacer-560] - CM setting requested API account spec to DUQ248904.(API)
+2026-07-14 01:05:13.365 INFO  [JTS-EMsgPacer-560] - CM Sending current account image DUQ248904 to API
+2026-07-14 01:05:13.679 INFO  [JTS-AsyncNonLocked-32] - Sending 0 execution reports to EServer 8471
+2026-07-14 01:05:13.694 INFO  [JTS-EMsgPacer-564] - Sending for ticker=4 market data info: bboExchangeAndSecType=null, snapshot perms=IRRELEVANT.
+2026-07-14 01:05:22.487 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:05:22.489 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:05:22.489 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:05:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:05:22.490 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:05:22.491 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:05:22.492 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:05:22.492 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:05:22.492 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:05:22.493 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:05:22.493 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:05], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:05:22.494 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:05:22.800 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:05:22.800 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:05:22.801 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:05:22.801 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:05:24.810 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:05:24.810 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:05:24.810 INFO  [JTS-OrphanEcsCleaner-565] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:05:33.695 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -694 diff -457
+2026-07-14 01:05:33.695 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:05:33.000 (GMT) [1784005533000], local time: 2026-07-14 05:05:33.695 (GMT), local time: 2026-07-14 01:05:33.695 (EDT), difference in seconds: -0.695, handling delta:1 [Msg1]
+2026-07-14 01:05:43.699 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:05:43.699 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:06:13.715 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -715 diff -21
+2026-07-14 01:06:13.715 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:06:13.000 (GMT) [1784005573000], local time: 2026-07-14 05:06:13.715 (GMT), local time: 2026-07-14 01:06:13.715 (EDT), difference in seconds: -0.715, handling delta:0 [Msg1]
+2026-07-14 01:06:15.071 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:06:15.071 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:06:22.872 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:06:22.872 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:06:22.873 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:06:22.873 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:06:24.811 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:06:24.811 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:06:24.812 INFO  [JTS-OrphanEcsCleaner-566] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:06:46.362 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:06:46.363 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:06:53.740 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -740 diff -25
+2026-07-14 01:06:53.740 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:06:53.000 (GMT) [1784005613000], local time: 2026-07-14 05:06:53.740 (GMT), local time: 2026-07-14 01:06:53.740 (EDT), difference in seconds: -0.740, handling delta:0 [Msg1]
+2026-07-14 01:07:17.880 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:07:17.880 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:07:22.951 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:07:22.951 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:07:22.952 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:07:22.952 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:07:24.811 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:07:24.811 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:07:24.811 INFO  [JTS-OrphanEcsCleaner-567] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:07:30.644 INFO  [JTS-DeadlockMonitor-2] - Memory:total=4,194,304KB free=3,970,018KB HeapUsage: Max=4,194,304KB used=221,166KB committed=278,528KB NonHeapUsage: Max=0KB used=210,341KB committed=215,488KB
+2026-07-14 01:07:31.646 INFO  [JTS-DeadlockMonitor-2] - CPU:cur=0.70% avg=0.06% 30 min avg=0.07% 10 min avg=0.10% 5 min avg=0.09% 1 min avg=0.12%
+GC:called=52 times CPU used=0.00%
+Finalizer:cur=0.00% avg=0.00% 30 min avg=0.00% 10 min avg=0.00% 5 min avg=0.00% 1 min avg=0.00%
+Threads Count:curr live=101 curr daemon=45
+2026-07-14 01:07:33.763 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -762 diff -22
+2026-07-14 01:07:33.763 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:07:33.000 (GMT) [1784005653000], local time: 2026-07-14 05:07:33.763 (GMT), local time: 2026-07-14 01:07:33.763 (EDT), difference in seconds: -0.763, handling delta:1 [Msg1]
+2026-07-14 01:07:49.305 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:07:49.305 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:08:13.785 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -785 diff -23
+2026-07-14 01:08:13.787 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:08:13.000 (GMT) [1784005693000], local time: 2026-07-14 05:08:13.785 (GMT), local time: 2026-07-14 01:08:13.785 (EDT), difference in seconds: -0.785, handling delta:0 [Msg1]
+2026-07-14 01:08:20.731 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:08:20.731 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:08:22.488 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:08:22.489 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:08:22.491 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:08:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:08:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:08:22.528 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:08:22.530 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:08:22.533 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:08:22.533 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:08:22.535 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:08:22.536 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:08], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:08:22.536 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:08:23.034 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:08:23.034 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:08:23.049 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:08:23.049 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:08:24.812 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:08:24.812 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:08:24.812 INFO  [JTS-OrphanEcsCleaner-568] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:08:25.093 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=361 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.193 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=362 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.292 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=363 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.392 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=364 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.493 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=365 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.593 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=366 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.692 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=367 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.792 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=368 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.893 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=369 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:25.994 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=370 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.082 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=378 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.101 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=380 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.109 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=381 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=371 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=376 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=374 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=372 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=375 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=377 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=373 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.161 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=379 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.181 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=384 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.200 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=387 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.200 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=385 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.200 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=386 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.210 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=382 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.272 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=383 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.281 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=388 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.300 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=389 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.363 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=390 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:26.442 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=391 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:08:46.381 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -381 diff 404
+2026-07-14 01:08:46.381 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:08:46.000 (GMT) [1784005726000], local time: 2026-07-14 05:08:46.381 (GMT), local time: 2026-07-14 01:08:46.381 (EDT), difference in seconds: -0.381, handling delta:0 [Msg1]
+2026-07-14 01:08:52.203 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:08:52.203 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:09:23.124 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:09:23.124 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:09:23.140 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:09:23.140 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:09:23.570 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:09:23.570 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:09:24.812 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:09:24.812 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 31
+2026-07-14 01:09:24.814 INFO  [JTS-OrphanEcsCleaner-571] - 9 orphan ecs removed in 1 msec
+2026-07-14 01:09:24.814 INFO  [JTS-OrphanEcsCleaner-571] - Stop orphan ecs cleaning (force=false). Cleaned 9 of 31 orphan ecs.
+2026-07-14 01:09:26.404 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -404 diff -23
+2026-07-14 01:09:26.404 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:09:26.000 (GMT) [1784005766000], local time: 2026-07-14 05:09:26.404 (GMT), local time: 2026-07-14 01:09:26.404 (EDT), difference in seconds: -0.404, handling delta:0 [Msg1]
+2026-07-14 01:09:54.963 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:09:54.963 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:10:06.427 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -427 diff -23
+2026-07-14 01:10:06.428 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:10:06.000 (GMT) [1784005806000], local time: 2026-07-14 05:10:06.427 (GMT), local time: 2026-07-14 01:10:06.427 (EDT), difference in seconds: -0.427, handling delta:0 [Msg1]
+2026-07-14 01:10:19.538 INFO  [JTS-EServerSocket-556] - [8471:178:178:1:0:0:0:ERR] Socket connection for client{8471} has closed. Reason: Connection terminated
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - ArEServer: Removing 552025533 with id 8471
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - eServersChanged: 5
+2026-07-14 01:10:19.539 INFO  [JTS-SocketListener-56] - State: HEADER, IsAPI: UNKNOWN
+2026-07-14 01:10:19.539 INFO  [JTS-SocketListener-56] - State: STOP, IsAPI: YES
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocketNotifier-557] - Terminating async queue thread
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - Cleaning up [serverId: 8471]...
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - Cleaning up [serverId: 8471]...
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - Cleaning up [serverId: 8471]...
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - [ApiAccountAdditionMgr] Cleaning up [serverId=8471]...
+2026-07-14 01:10:19.539 INFO  [JTS-SocketListener-56] - ArEServer: Adding 1144661218 with id -
+2026-07-14 01:10:19.539 INFO  [JTS-SocketListener-56] - eServersChanged: 6
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - ============ EServerSocket messages stats ============
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - Number of socket messages pushed to updates queue: 4
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - Number of socket messages sent directly: 52128
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - =======================================================
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - There are no API orders being processed.
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - SecDefRequestTimeOut: There are no timed out SecDef requests.
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - UnhandledOrderPresetRequest: There are no unprocessed order preset requests.
+2026-07-14 01:10:19.539 INFO  [JTS-EServerSocket-556] - [8471:178:178:1:0:0:0:SYS] Ending conversation with client{8471} at 127.0.0.1
+2026-07-14 01:10:19.539 INFO  [JTS-EWriter20-558] - [8471:178:178:1:0:0:0:SYS] Writer thread terminated for socket client{8471}.
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocket-573] - [-:178:178:1:0:0:0:SYS] Starting new conversation with client on 127.0.0.1
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocket-573] - [-:178:178:1:0:0:0:SYS] Server version is 178
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocket-573] - [-:178:178:1:0:0:0:SYS] Client version is 178
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocket-573] - [-:178:178:1:0:0:0:SYS] is 3rdParty true
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocketNotifier-574] - Starting async queue thread
+2026-07-14 01:10:19.540 INFO  [JTS-EServerSocket-573] - Start API message, ClientID=4372
+2026-07-14 01:10:19.541 INFO  [JTS-EMsgPacer-577] - sendMissingSecDefRequests: Num missing = 0
+2026-07-14 01:10:19.541 INFO  [JTS-EMsgPacer-577] - Positions are received for accounts: {DUQ248904=0}
+2026-07-14 01:10:19.541 INFO  [JTS-EMsgPacer-577] - Process immidiately open orders request: ReqOpenOrders(5) eServer: EServerSocket::[EServer::[m_serverId=4372m_clientVersion=178m_subscribedToNews=POPUPm_accountDataRequestCode=m_reader=JTS-EServerSocket-573m_logger=ELogger::[m_logLevel=2]m_logRec=ELogRecord::[m_logLevel=5m_message=m_requestMsgType=0m_responseMsgType=0m_bReset=truem_nestedException=null]]m_socket=4002m_dis=Setm_dos=Setm_data=Setm_writer=EWriter::[Thread[JTS-EWriter21-575,6,main]s_threadNo=22m_data=Setm_outputStream=Set]
+2026-07-14 01:10:19.641 INFO  [JTS-EMsgPacer-577] - Sending completed orders request for serverId=4372 ...
+2026-07-14 01:10:19.641 INFO  [JTS-ActivityBus-34] - Received 0 completed order(s) for serverId=4372
+2026-07-14 01:10:19.741 INFO  [JTS-EMsgPacer-577] - Starting compressor
+2026-07-14 01:10:19.741 INFO  [JTS-EMsgPacer-577] - Shutting down compressor. FlatLen:0
+2026-07-14 01:10:19.741 INFO  [JTS-EMsgPacer-577] - CM setting requested API account spec to DUQ248904.(API)
+2026-07-14 01:10:19.741 INFO  [JTS-EMsgPacer-577] - CM Sending current account image DUQ248904 to API
+2026-07-14 01:10:19.843 INFO  [JTS-AsyncNonLocked-32] - Sending 0 execution reports to EServer 4372
+2026-07-14 01:10:19.858 INFO  [JTS-EMsgPacer-581] - Sending for ticker=4 market data info: bboExchangeAndSecType=null, snapshot perms=IRRELEVANT.
+2026-07-14 01:10:23.196 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:10:23.196 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:10:23.197 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:10:23.197 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:10:24.813 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:10:24.813 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:10:24.813 INFO  [JTS-OrphanEcsCleaner-582] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:10:26.396 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:10:26.396 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:10:39.856 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 145 diff 572
+2026-07-14 01:10:39.856 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:10:40.000 (GMT) [1784005840000], local time: 2026-07-14 05:10:39.856 (GMT), local time: 2026-07-14 01:10:39.856 (EDT), difference in seconds: 0.144, handling delta:1 [Msg1]
+2026-07-14 01:10:57.780 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:10:57.780 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:11:19.879 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 121 diff -24
+2026-07-14 01:11:19.879 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:11:20.000 (GMT) [1784005880000], local time: 2026-07-14 05:11:19.879 (GMT), local time: 2026-07-14 01:11:19.879 (EDT), difference in seconds: 0.121, handling delta:0 [Msg1]
+2026-07-14 01:11:22.485 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:11:22.485 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:11:22.486 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:11:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:11:22.526 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:11:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:11:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:11:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:11:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:11:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:11:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:11], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:11:22.528 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:11:23.232 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:11:23.232 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:11:23.233 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:11:23.233 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:11:24.813 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:11:24.813 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:11:24.813 INFO  [JTS-OrphanEcsCleaner-583] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:11:29.113 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:11:29.113 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:11:59.900 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 100 diff -21
+2026-07-14 01:11:59.901 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:12:00.000 (GMT) [1784005920000], local time: 2026-07-14 05:11:59.900 (GMT), local time: 2026-07-14 01:11:59.900 (EDT), difference in seconds: 0.100, handling delta:0 [Msg1]
+2026-07-14 01:12:00.616 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:12:00.616 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:12:23.279 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:12:23.279 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:12:23.301 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:12:23.301 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:12:24.813 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:12:24.813 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:12:24.814 INFO  [JTS-OrphanEcsCleaner-584] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:12:30.674 INFO  [JTS-DeadlockMonitor-2] - Memory:total=4,194,304KB free=4,004,719KB HeapUsage: Max=4,194,304KB used=187,533KB committed=278,528KB NonHeapUsage: Max=0KB used=213,090KB committed=216,896KB
+2026-07-14 01:12:31.676 INFO  [JTS-DeadlockMonitor-2] - CPU:cur=0.23% avg=0.07% 30 min avg=0.11% 10 min avg=0.17% 5 min avg=0.25% 1 min avg=0.20%
+GC:called=80 times CPU used=0.00%
+Finalizer:cur=0.00% avg=0.00% 30 min avg=0.00% 10 min avg=0.00% 5 min avg=0.00% 1 min avg=0.00%
+Threads Count:curr live=101 curr daemon=45
+2026-07-14 01:12:32.092 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:12:32.092 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:12:39.922 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 78 diff -22
+2026-07-14 01:12:39.922 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:12:40.000 (GMT) [1784005960000], local time: 2026-07-14 05:12:39.922 (GMT), local time: 2026-07-14 01:12:39.922 (EDT), difference in seconds: 0.078, handling delta:0 [Msg1]
+2026-07-14 01:13:03.590 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:13:03.590 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:13:19.945 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to 55 diff -23
+2026-07-14 01:13:19.945 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:13:20.000 (GMT) [1784006000000], local time: 2026-07-14 05:13:19.945 (GMT), local time: 2026-07-14 01:13:19.945 (EDT), difference in seconds: 0.055, handling delta:0 [Msg1]
+2026-07-14 01:13:23.374 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:13:23.374 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:13:23.389 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:13:23.390 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:13:24.814 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:13:24.814 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 22
+2026-07-14 01:13:24.814 INFO  [JTS-OrphanEcsCleaner-585] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 22 orphan ecs.
+2026-07-14 01:13:35.045 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:13:35.045 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:13:38.178 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=392 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.277 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=393 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.377 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=394 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.478 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=395 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.578 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=396 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.678 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=397 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.778 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=398 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.878 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=399 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:38.978 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=400 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.078 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=401 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.178 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=402 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.196 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=407 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.203 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=405 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.204 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=403 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.204 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=406 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.204 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=408 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.204 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=404 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.204 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=410 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.240 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=409 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.277 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=411 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.284 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=412 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.293 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=413 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.301 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=414 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.309 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=415 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.371 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=416 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.371 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=418 market data info: bboExchangeAndSecType=9c0001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.371 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=417 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.428 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=421 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.476 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=419 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.477 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=420 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:39.517 INFO  [JTS-usfarmDispatcherS10-212S10-213] - Sending for ticker=422 market data info: bboExchangeAndSecType=a60001, snapshot perms=REALTIME_TOP.
+2026-07-14 01:13:59.388 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -388 diff -443
+2026-07-14 01:13:59.388 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:13:59.000 (GMT) [1784006039000], local time: 2026-07-14 05:13:59.388 (GMT), local time: 2026-07-14 01:13:59.388 (EDT), difference in seconds: -0.388, handling delta:0 [Msg1]
+2026-07-14 01:14:06.343 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:14:06.343 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:14:22.484 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:14:22.486 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.31], m_severity[0]
+2026-07-14 01:14:22.486 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:14:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:14:22.527 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.33], m_severity[0]
+2026-07-14 01:14:22.527 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:14:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:14:22.528 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [SR.Socket.34], m_severity[0]
+2026-07-14 01:14:22.528 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:14:22.529 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:14:22.529 INFO  [JTS-CCPDispatcherS18-314] - updateCachedValues: KeyValuePair m_firstKey [NetLiquidation], m_accountSpec [DUQ248904.], m_currency [USD], m_timeStamp [01:14], m_value [2000.00], m_ddeId [2147483647], m_reqId [AR.35], m_severity[0]
+2026-07-14 01:14:22.529 INFO  [JTS-CCPDispatcherS18-314] - [6055:178:178:1:0:0:0:ERR] Can't write, socket client{6055} is closing.
+2026-07-14 01:14:23.442 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:14:23.442 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:14:23.444 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:14:23.444 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:14:24.815 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:14:24.815 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 31
+2026-07-14 01:14:24.818 INFO  [JTS-OrphanEcsCleaner-588] - 22 orphan ecs removed in 2 msec
+2026-07-14 01:14:24.818 INFO  [JTS-OrphanEcsCleaner-588] - Stop orphan ecs cleaning (force=false). Cleaned 22 of 31 orphan ecs.
+2026-07-14 01:14:37.896 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:14:37.896 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:14:39.411 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -411 diff -23
+2026-07-14 01:14:39.411 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:14:39.000 (GMT) [1784006079000], local time: 2026-07-14 05:14:39.411 (GMT), local time: 2026-07-14 01:14:39.411 (EDT), difference in seconds: -0.411, handling delta:0 [Msg1]
+2026-07-14 01:15:09.334 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:15:09.335 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:15:19.434 INFO  [JTS-CCPDispatcherS18-314] - Setting time offset to -434 diff -23
+2026-07-14 01:15:19.434 INFO  [JTS-CCPDispatcherS18-314] - CCP reported time: 2026-07-14 05:15:19.000 (GMT) [1784006119000], local time: 2026-07-14 05:15:19.434 (GMT), local time: 2026-07-14 01:15:19.434 (EDT), difference in seconds: -0.434, handling delta:0 [Msg1]
+2026-07-14 01:15:23.506 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:15:23.506 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:15:23.508 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
+2026-07-14 01:15:23.508 WARN  [JTS-SocketListener-56] - API client version is missing.
+2026-07-14 01:15:24.816 INFO  [JTS-Cleaner-36] - market data wrapper, cleaning maps
+2026-07-14 01:15:24.816 INFO  [JTS-Cleaner-36] - Start orphan ecs cleaning (force=false). Total orphan ecs to remove: 9
+2026-07-14 01:15:24.818 INFO  [JTS-OrphanEcsCleaner-589] - Stop orphan ecs cleaning (force=false). Cleaned 0 of 9 orphan ecs.
+2026-07-14 01:15:26.158 INFO  [JTS-EServerSocket-573] - [4372:178:178:1:0:0:0:ERR] Socket connection for client{4372} has closed. Reason: Connection terminated
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - ArEServer: Removing 1144661218 with id 4372
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - eServersChanged: 5
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocketNotifier-574] - Terminating async queue thread
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - Cleaning up [serverId: 4372]...
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - Cleaning up [serverId: 4372]...
+2026-07-14 01:15:26.159 INFO  [JTS-SocketListener-56] - State: HEADER, IsAPI: UNKNOWN
+2026-07-14 01:15:26.159 INFO  [JTS-SocketListener-56] - State: STOP, IsAPI: YES
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - Cleaning up [serverId: 4372]...
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - [ApiAccountAdditionMgr] Cleaning up [serverId=4372]...
+2026-07-14 01:15:26.159 INFO  [JTS-SocketListener-56] - ArEServer: Adding 492795449 with id -
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - ============ EServerSocket messages stats ============
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - Number of socket messages pushed to updates queue: 4
+2026-07-14 01:15:26.159 INFO  [JTS-SocketListener-56] - eServersChanged: 6
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - Number of socket messages sent directly: 54636
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - =======================================================
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - There are no API orders being processed.
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - SecDefRequestTimeOut: There are no timed out SecDef requests.
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - UnhandledOrderPresetRequest: There are no unprocessed order preset requests.
+2026-07-14 01:15:26.159 INFO  [JTS-EWriter21-575] - [4372:178:178:1:0:0:0:SYS] Writer thread terminated for socket client{4372}.
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-573] - [4372:178:178:1:0:0:0:SYS] Ending conversation with client{4372} at 127.0.0.1
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocketNotifier-592] - Starting async queue thread
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-591] - [-:178:178:1:0:0:0:SYS] Starting new conversation with client on 127.0.0.1
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-591] - [-:178:178:1:0:0:0:SYS] Server version is 178
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-591] - [-:178:178:1:0:0:0:SYS] Client version is 178
+2026-07-14 01:15:26.159 INFO  [JTS-EServerSocket-591] - [-:178:178:1:0:0:0:SYS] is 3rdParty true
+2026-07-14 01:15:26.160 INFO  [JTS-EServerSocket-591] - Start API message, ClientID=9311
+2026-07-14 01:15:26.161 INFO  [JTS-EMsgPacer-595] - sendMissingSecDefRequests: Num missing = 0
+2026-07-14 01:15:26.161 INFO  [JTS-EMsgPacer-595] - Positions are received for accounts: {DUQ248904=0}
+2026-07-14 01:15:26.162 INFO  [JTS-EMsgPacer-595] - Process immidiately open orders request: ReqOpenOrders(5) eServer: EServerSocket::[EServer::[m_serverId=9311m_clientVersion=178m_subscribedToNews=POPUPm_accountDataRequestCode=m_reader=JTS-EServerSocket-591m_logger=ELogger::[m_logLevel=2]m_logRec=ELogRecord::[m_logLevel=5m_message=m_requestMsgType=0m_responseMsgType=0m_bReset=truem_nestedException=null]]m_socket=4002m_dis=Setm_dos=Setm_data=Setm_writer=EWriter::[Thread[JTS-EWriter22-593,6,main]s_threadNo=23m_data=Setm_outputStream=Set]
+2026-07-14 01:15:26.261 INFO  [JTS-EMsgPacer-595] - Sending completed orders request for serverId=9311 ...
+2026-07-14 01:15:26.261 INFO  [JTS-ActivityBus-34] - Received 0 completed order(s) for serverId=9311
+2026-07-14 01:15:26.361 INFO  [JTS-EMsgPacer-595] - Starting compressor
+2026-07-14 01:15:26.361 INFO  [JTS-EMsgPacer-595] - Shutting down compressor. FlatLen:0
+2026-07-14 01:15:26.361 INFO  [JTS-EMsgPacer-595] - CM setting requested API account spec to DUQ248904.(API)
+2026-07-14 01:15:26.361 INFO  [JTS-EMsgPacer-595] - CM Sending current account image DUQ248904 to API
+2026-07-14 01:15:26.467 INFO  [JTS-AsyncNonLocked-32] - Sending 0 execution reports to EServer 9311
+2026-07-14 01:15:26.581 INFO  [JTS-EMsgPacer-598] - Sending for ticker=4 market data info: bboExchangeAndSecType=null, snapshot perms=IRRELEVANT.
+2026-07-14 01:15:40.802 ERROR [JTS-SocketListener-56] - Client disconnected before version was sent. Reason: Connection terminated
