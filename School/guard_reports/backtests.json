@@ -1,0 +1,13 @@
+[
+	{
+		"runId": "2026-08-03-mr-horizon",
+		"date": "2026-08-03",
+		"strategy": "mean_reversion_horizon",
+		"trades": 41,
+		"winRate": 0.5854,
+		"sharpe": 1.12,
+		"pnl": 386.42,
+		"verdict": "Improved",
+		"notes": "Sample row. Your EOD job overwrites this file with one object per backtest run. winRate is 0..1 (not a percentage). verdict is Improved | Flat | Degraded."
+	}
+]

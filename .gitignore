@@ -60,8 +60,16 @@ mean_reversion_triggers.jsonl
 # ---- Generated reports / snapshots / archives / large data ----------------
 _archive_stale/
 _school_archive/
-School/
 EOD_Snaps/
+
+# ---- School/ is runtime noise, EXCEPT the Security_Guard source -----------
+# Note: must be `School/*` not `School/`. Git will not descend into a fully
+# excluded directory, so `School/` would make the negations below dead rules.
+School/*
+!School/Security_Guard/
+!School/guard_reports/
+School/Security_Guard/local/*.log
+
 reports/
 backtest_results/
 brain/backtest_results/
